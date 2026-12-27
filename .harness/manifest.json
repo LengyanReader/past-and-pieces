@@ -1,0 +1,205 @@
+{
+  "version": "0.1.0",
+  "created": "2026-12-27T11:34:53+00:00",
+  "task": {
+    "text": "为长期文化遗产研究仓库 Past & Pieces(中瑞物质文化遗产交流)建立资料与数据库基础设施:系统采集、核实、关联全球文化遗产研究资料,产出文档与知识库,中英双语,结论可溯源,跨会话可续接",
+    "domain": "digital-humanities",
+    "goal": "以中国-瑞典物质文化遗产交流为第一个切入点,系统采集、核实、关联全球文化遗产研究资料(DB01-DB05 + 知识图谱),产出可溯源的中英双语研究文档与知识库;仓库同时是研究资料库与研究过程的记录系统",
+    "notes": "Project deliverables (README/docs/raw_ref) added to the files list by the deriving agent so `harness check` also verifies their existence and rendering (2026-12-27). 2026-12-27 round 2: D08.1 schema + data-dictionary + registry seed files added to the files list."
+  },
+  "features": {
+    "horizon": "long_running",
+    "verifiability": "medium",
+    "stakes": "medium",
+    "grounding": "required",
+    "artifact": "mixed",
+    "tool_surface": "external",
+    "collaboration": "human_review",
+    "domain": "digital-humanities",
+    "source": "flags",
+    "notes": []
+  },
+  "capabilities": [
+    "baseline-discipline",
+    "verification-gate",
+    "resumable-memory",
+    "traceable-sources",
+    "self-improving-loop",
+    "tool-use",
+    "human-review-gate",
+    "sandboxed-execution",
+    "portable-skills",
+    "ambition-elevation",
+    "expert-instruments",
+    "cross-field-crew",
+    "bidirectional-capability-flow",
+    "context-budget-policy",
+    "untrusted-content-discipline",
+    "durable-execution",
+    "cost-budget-caps",
+    "eval-driven-development",
+    "loop-discipline",
+    "graph-orchestration",
+    "ontology-as-contract",
+    "entity-resolution",
+    "evidence-bounded-generation",
+    "schema-evolution"
+  ],
+  "modules": [
+    {
+      "module_id": "M0",
+      "title_en": "Meta-principles",
+      "title_zh": "元原则",
+      "rule_en": "Truth and traceability outrank speed; automate only observe/record/rank",
+      "enabled": true,
+      "params": {},
+      "reasons": [
+        "always: load-bearing invariants (M0)",
+        "capability: baseline-discipline, ambition-elevation, bidirectional-capability-flow"
+      ]
+    },
+    {
+      "module_id": "M1",
+      "title_en": "Context engineering",
+      "title_zh": "上下文工程",
+      "rule_en": "Context is a finite, scarce resource - curate, don't dump",
+      "enabled": true,
+      "params": {
+        "context_policy": "index-first; minimal high-signal set"
+      },
+      "reasons": [
+        "always: context is consumed by every step (M0.6)",
+        "capability: baseline-discipline, context-budget-policy"
+      ]
+    },
+    {
+      "module_id": "M2",
+      "title_en": "Long-running agents",
+      "title_zh": "长时程 agent",
+      "rule_en": "Externalize memory; advance incrementally; make every run resumable",
+      "enabled": true,
+      "params": {
+        "memory_depth": "durable"
+      },
+      "reasons": [
+        "horizon=long_running >= session",
+        "capability: resumable-memory, context-budget-policy, durable-execution, loop-discipline, graph-orchestration"
+      ]
+    },
+    {
+      "module_id": "M3",
+      "title_en": "Verification & gates",
+      "title_zh": "验证与门禁",
+      "rule_en": "Define done before work; verify the verifier; hard vs soft gates",
+      "enabled": true,
+      "params": {
+        "gate_strictness": "standard"
+      },
+      "reasons": [
+        "always: verify before done (M0.3)",
+        "strictness from verifiability=medium, stakes=medium",
+        "capability: verification-gate, sandboxed-execution, ambition-elevation, expert-instruments, durable-execution, cost-budget-caps, eval-driven-development, loop-discipline, ontology-as-contract, evidence-bounded-generation"
+      ]
+    },
+    {
+      "module_id": "M4",
+      "title_en": "Provenance & integrity",
+      "title_zh": "来源与完整性",
+      "rule_en": "Every fact traceable to a primary source; uncertain means uncertain",
+      "enabled": true,
+      "params": {
+        "provenance": "required"
+      },
+      "reasons": [
+        "grounding=required, artifact=mixed",
+        "capability: traceable-sources, expert-instruments, untrusted-content-discipline, ontology-as-contract, entity-resolution, evidence-bounded-generation, schema-evolution"
+      ]
+    },
+    {
+      "module_id": "M5",
+      "title_en": "Self-evolution",
+      "title_zh": "自演化",
+      "rule_en": "signal -> audit -> mutation -> journal, human-gated",
+      "enabled": true,
+      "params": {
+        "evolution_cadence": "periodic"
+      },
+      "reasons": [
+        "horizon=long_running >= multi_session",
+        "capability: self-improving-loop, bidirectional-capability-flow, eval-driven-development"
+      ]
+    },
+    {
+      "module_id": "M6",
+      "title_en": "Tools & skills",
+      "title_zh": "工具与技能",
+      "rule_en": "Minimal toolset; biased errors; skills load progressively",
+      "enabled": true,
+      "params": {
+        "tool_surface": "external"
+      },
+      "reasons": [
+        "tool_surface=external",
+        "capability: tool-use, sandboxed-execution, portable-skills, expert-instruments, cross-field-crew, untrusted-content-discipline, loop-discipline"
+      ]
+    },
+    {
+      "module_id": "M7",
+      "title_en": "Change governance",
+      "title_zh": "变更治理",
+      "rule_en": "Single source of truth; reviewable diffs; no unsolicited destructive acts",
+      "enabled": true,
+      "params": {
+        "commit_policy": "conventional commits; commit ok; never auto-push"
+      },
+      "reasons": [
+        "always: single source of truth + reviewable diffs (M0.5/M0.9)",
+        "capability: baseline-discipline, sandboxed-execution, bidirectional-capability-flow, untrusted-content-discipline, cost-budget-caps, schema-evolution"
+      ]
+    },
+    {
+      "module_id": "M8",
+      "title_en": "Collaboration & sessions",
+      "title_zh": "协作与会话",
+      "rule_en": "Explicit contracts; escalate decisions; hand off with state",
+      "enabled": true,
+      "params": {
+        "collaboration": "human_review",
+        "autonomy": "medium"
+      },
+      "reasons": [
+        "collaboration=human_review, stakes=medium",
+        "capability: human-review-gate, ambition-elevation, cross-field-crew, graph-orchestration"
+      ]
+    }
+  ],
+  "files": [
+    ".harness/PROVENANCE.md",
+    ".harness/capabilities.local.md",
+    ".harness/check.py",
+    ".harness/decisions.md",
+    ".harness/gates.md",
+    ".harness/ledger.md",
+    ".harness/manifest.json",
+    ".harness/pointer.json",
+    ".harness/skills/README.md",
+    ".harness/skills/harness-digital-humanities/SKILL.md",
+    ".harness/working-set.json",
+    "AGENTS.md",
+    "README.md",
+    "data-infrastructure/schema/01-er-model.md",
+    "data-infrastructure/schema/02-data-dictionary.md",
+    "data-infrastructure/schema/03-entry-templates.md",
+    "data-infrastructure/schema/README.md",
+    "docs/CHINA-SWEDEN-HERITAGE.md",
+    "docs/PROJECT_OVERVIEW.md",
+    "docs/THESIS-DIRECTIONS.md",
+    "raw_ref/chatgpt-share-2026-12-27.md",
+    "sources-archives/README.md",
+    "sources-archives/registry/CLM.md",
+    "sources-archives/registry/INS-PER.md",
+    "sources-archives/registry/SRC.md",
+    "tasks/PLAN.md",
+    "tasks/PROGRESS.md"
+  ]
+}
