@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="ER 模型" data-title-en="ER Model">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ER 模型 / ER Model · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html" class="active"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">data-infrastructure/schema/01-er-model.md</span><div class="doc-title"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></div><div class="doc-sum"><span class="i18n-zh">实体类型、关系方向、证据链模型</span><span class="i18n-en">Entity types, relation directions, evidence-chain model</span></div></div>
+<article class="doc">
+<h1 id="01-er-model-实体关系模型">01 · ER Model · 实体关系模型</h1>
+<blockquote>
+<p>声明在抽取之前(M4.11):实体类型、关系方向、允许值先定,后采集。无法按本模型表达的内容 = 缺陷记录,不悄悄保留。</p>
+</blockquote>
+<h2 id="1-实体总览10-类-1-名称表">1. 实体总览(10 类 + 1 名称表)</h2>
+<table>
+<thead>
+<tr>
+<th>实体</th>
+<th>ID 前缀</th>
+<th>说明</th>
+<th>所属逻辑库</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source 来源资料</td>
+<td>SRC-</td>
+<td>论文、书籍、档案、照片、地图、网页、机构报告、原始记录</td>
+<td>DB01</td>
+</tr>
+<tr>
+<td>Heritage Object 遗产对象</td>
+<td>OBJ-</td>
+<td>文物、化石、科学标本、历史仪器、建筑、园林、工艺品</td>
+<td>DB02</td>
+</tr>
+<tr>
+<td>Collection 收藏</td>
+<td>COL-</td>
+<td>一批对象的馆藏/收藏集合(如 Lagrelius 收藏、安特生收藏)</td>
+<td>DB02</td>
+</tr>
+<tr>
+<td>Person 人物</td>
+<td>PER-</td>
+<td>研究人员、收藏家、考古学家、科学家等</td>
+<td>DB03</td>
+</tr>
+<tr>
+<td>Institution 机构</td>
+<td>INS-</td>
+<td>博物馆、大学、档案馆、研究机构、政府机构</td>
+<td>DB03</td>
+</tr>
+<tr>
+<td>Place 地点</td>
+<td>PLC-</td>
+<td>遗址、城市、地点、馆址</td>
+<td>DB03</td>
+</tr>
+<tr>
+<td>Event 事件</td>
+<td>EVT-</td>
+<td>考察、发掘、采集、运输、收藏、转让、研究、展览、修复、合作、协议、数字化</td>
+<td>DB04</td>
+</tr>
+<tr>
+<td>Research Question 研究问题</td>
+<td>QST-</td>
+<td>待核实问题、研究空白</td>
+<td>DB05</td>
+</tr>
+<tr>
+<td>Claim 事实主张</td>
+<td>CLM-</td>
+<td>历史事实、学术解释、评价、法律主张、规范建议</td>
+<td>DB05</td>
+</tr>
+<tr>
+<td>Project 研究项目</td>
+<td>PRJ-</td>
+<td>专题资料集/研究项目(CS02-A 等)</td>
+<td>跨库</td>
+</tr>
+<tr>
+<td>Entity Name 实体名称</td>
+<td>NAM-</td>
+<td>多语言名称、别名,关联到任一实体</td>
+<td>DB03</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-er-图mermaid">2. ER 图(Mermaid)</h2>
+<pre><code class="language-mermaid">erDiagram
+    SRC ||--o{ CLM_SUPPORT : supports
+    CLM ||--o{ CLM_SUPPORT : &quot;is supported by&quot;
+    SRC }o--|| COL : &quot;describes (collection_id)&quot;
+    OBJ }o--|| COL : &quot;belongs to&quot;
+    OBJ }o--o| PLC : &quot;origin_place / current_location&quot;
+    OBJ }o--o| PER : &quot;collector / creator&quot;
+    OBJ }o--o| INS : &quot;held by&quot;
+    OBJ }o--o| SRC : &quot;source_refs&quot;
+    EVT ||--o{ EVT_PARTICIPANT : involves
+    EVT_PARTICIPANT }o--o| OBJ : &quot;object&quot;
+    EVT_PARTICIPANT }o--o| PER : &quot;person&quot;
+    EVT_PARTICIPANT }o--o| INS : &quot;institution&quot;
+    EVT_PARTICIPANT }o--o| PLC : &quot;place&quot;
+    EVT_PARTICIPANT }o--o| COL : &quot;collection&quot;
+    EVT_PARTICIPANT }o--o| SRC : &quot;witness/source&quot;
+    EVT }o--o| SRC : &quot;evidenced by&quot;
+    REL }o--o| OBJ : &quot;from&quot;
+    REL }o--o| PER : &quot;from&quot;
+    REL }o--o| INS : &quot;from&quot;
+    REL }o--o| PLC : &quot;from&quot;
+    REL }o--o| COL : &quot;from&quot;
+    REL }o--o| SRC : &quot;attested by&quot;
+    QST }o--o| CLM : &quot;related&quot;
+    QST }o--o| PRJ : &quot;scoped by&quot;
+    CLM }o--o| PRJ : &quot;scoped by&quot;
+    PRJ }o--o| SRC : &quot;collects&quot;
+    NAM }o--o| PER : &quot;names&quot;
+    NAM }o--o| INS : &quot;names&quot;
+    NAM }o--o| PLC : &quot;names&quot;
+    NAM }o--o| OBJ : &quot;names&quot;
+    NAM }o--o| COL : &quot;names&quot;
+</code></pre>
+<h2 id="3-关系方向与允许值先声明的本体契约">3. 关系方向与允许值(先声明的本体契约)</h2>
+<p><strong>EVT_PARTICIPANT.role(事件参与角色,方向:实体 → 事件):</strong></p>
+<table>
+<thead>
+<tr>
+<th>role</th>
+<th>语义</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>agent</td>
+<td>行动主体(组织者/领导者)</td>
+<td>安特生 → 考察事件</td>
+</tr>
+<tr>
+<td>collector</td>
+<td>采集者</td>
+<td>Zdansky → 标本采集</td>
+</tr>
+<tr>
+<td>subject</td>
+<td>事件作用对象</td>
+<td>化石 → 运输事件</td>
+</tr>
+<tr>
+<td>place</td>
+<td>事件发生地</td>
+<td>周口店 → 发掘事件</td>
+</tr>
+<tr>
+<td>origin</td>
+<td>来源地</td>
+<td>中国采集地 → 运输事件</td>
+</tr>
+<tr>
+<td>recipient</td>
+<td>接收方</td>
+<td>乌普萨拉大学 → 运输/收藏事件</td>
+</tr>
+<tr>
+<td>witness</td>
+<td>记录者/见证文献</td>
+<td>原始档案 → 事件</td>
+</tr>
+<tr>
+<td>institution</td>
+<td>参与机构</td>
+<td>地质调查所 → 合作事件</td>
+</tr>
+<tr>
+<td>co_participant</td>
+<td>其他参与方</td>
+<td>IVPP → 当代合作</td>
+</tr>
+</tbody>
+</table>
+<p><strong>REL.relation_type(非事件性关系,方向: from → to):</strong></p>
+<table>
+<thead>
+<tr>
+<th>relation_type</th>
+<th>语义</th>
+<th>反向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>member_of</td>
+<td>对象属于收藏 / 人属于机构</td>
+<td>has_member</td>
+</tr>
+<tr>
+<td>located_at</td>
+<td>位于</td>
+<td>hosts</td>
+</tr>
+<tr>
+<td>part_of</td>
+<td>地点/机构的层级归属</td>
+<td>contains</td>
+</tr>
+<tr>
+<td>same_as_authority</td>
+<td>本地实体 ↔ 权威 ID(GETTY TGN / GeoNames / VIAF)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>alias_of</td>
+<td>别名指向规范实体(与 NAM 表互证)</td>
+<td>has_alias</td>
+</tr>
+<tr>
+<td>related_person</td>
+<td>人物间关系(师生/合作)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>supersedes</td>
+<td>记录被新记录取代(只重定向,不删除)</td>
+<td>superseded_by</td>
+</tr>
+</tbody>
+</table>
+<p><strong>CLM_SUPPORT.direction(证据方向):</strong> <code>supports</code>(支持)/ <code>contradicts</code>(相反证据)/ <code>context</code>(背景)。</p>
+<p><strong>CLM.claim_type(事实与解释分离,对话 [13] 10.1):</strong>
+<code>historical_fact</code>(历史事实)/ <code>scholarly_interpretation</code>(学术解释)/ <code>heritage_assessment</code>(遗产评价)/ <code>legal_claim</code>(法律主张)/ <code>normative_recommendation</code>(规范建议)。</p>
+<h2 id="4-证据链模型对话-13-五">4. 证据链模型(对话 [13] 五)</h2>
+<pre><code>CLM (主张) ── CLM_SUPPORT ──&gt; SRC (来源)
+                  │
+                  ├─ quote          原文片段(落到原文,不落到摘要;M4.16)
+                  ├─ span           定位(页码 / URL 片段 / 档案号)
+                  ├─ direction      supports | contradicts | context
+                  ├─ level          E1–E5 证据等级
+                  └─ independence   是否独立来源(三个网站复制同一介绍 ≠ 三个独立证据)
+</code></pre>
+<ul>
+<li>每条主张 → 具体来源 → 具体位置 → 该位置实际支持什么;集合级证据不自动下放到单件。</li>
+<li>相反证据必须登记;「暂无足够证据」是合法结论。</li>
+<li>主张状态(Verified 等)与证据链分开:状态是评估结果,证据链是原始依据。</li>
+</ul>
+<h2 id="5-知识图谱导出">5. 知识图谱导出</h2>
+<p>知识图谱边 = <code>EVT_PARTICIPANT</code> + <code>REL</code> + <code>CLM_SUPPORT</code> 的投影(人物、物品、地点、机构、事件、档案、结论的连接)。图谱建立在经过整理的结构化数据之上(对话 [13] 7.2),不作为原始存储。</p>
+<h2 id="6-时间模型对话-13-102">6. 时间模型(对话 [13] 10.2)</h2>
+<p>所有时间字段统一用 <strong>FUZZY_DATE</strong> 结构:</p>
+<pre><code>{ earliest: date | null      -- 最早可能日期
+, latest:   date | null      -- 最晚可能日期
+, precision: year|month|day|decade|century|unknown
+, expression_original: text  -- 原文表述(如「20世纪初」「1918至1923年间」)
+, source_id: SRC-            -- 该日期表述的来源
+}
+</code></pre>
+<h2 id="7-数据流对话-13-六">7. 数据流(对话 [13] 六)</h2>
+<p>发现资料 → 登记来源(SRC)→ 提取内容(保留原文与页码)→ 提取事实主张(CLM)→ 实体关联(NAM/EVT_PARTICIPANT/REL,处理别名与重复)→ 交叉核实(独立来源、原始档案、矛盾登记)→ 研究评估(状态/证据等级/未决问题)→ 正式入库(质量检查 + 修改历史)。</p>
+</article>
+<div class="pager"><a href="taxonomy.html">← <span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a><a href="data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

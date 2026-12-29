@@ -44,9 +44,14 @@ past-and-pieces/
 ├── methods-tools/            # 数字人文、AI、数据分析工具
 ├── roadmap/                  # 阶段目标、进度、待解决问题
 ├── tasks/                    # PLAN.md / PROGRESS.md(计划与进度)
+├── site/                     # 本地 HTML 阅读台(静态页面,见 site/README.md)
 ├── .harness/                 # harness 配置与溯源(gates、manifest、check 等)
 └── AGENTS.md                 # agent 操作手册(能力、规则、门禁)
 ```
+
+**本地阅读台(推荐入口):** `site/` 是由仓库内容自动生成的静态 HTML 站点(文档阅读页 + 资料与主张库搜索 + 交互式知识图谱)。
+- 直接双击 `site/index.html`,或运行 `python site/serve.py`(自动构建并在浏览器打开 http://127.0.0.1:8765/index.html)。
+- 更新后重建:先在 `data-infrastructure/database/` 依次运行 `python load.py`、`python export_graph.py`、`python validate.py`(硬门,须通过),再回仓库根运行 `python site/build.py`。说明见 [site/README.md](site/README.md)。
 
 **工作约定:**
 
@@ -56,8 +61,12 @@ past-and-pieces/
 - **仓库双重身份:** 既是研究资料库,也是研究过程的记录系统——保存结论,也保存结论如何形成、依据是什么、哪些尚不确定、后来如何修正。
 - **协作:** agent 工作遵循 [AGENTS.md](AGENTS.md) 与 `.harness/gates.md`;破坏性动作(删除、推送、发布)须用户明确同意。
 
-## 当前状态 · Status
+## 当前状态 · Status(2026-12-29)
 
-- ✅ 仓库建立、项目概览、对话原文存档、harness 落盘(2026-12-27)
-- ⏳ 待办:D08.1 数据 schema 与数据字典 → 机构与档案资源调查 → 第一批资料收集
-- ⚠️ 已知缺口:源对话中两条 ChatGPT 回复([1] 中瑞文物清单、[3] 论文选题方向)未能加载,内容缺失,待从原对话恢复或另行重建
+- ✅ 2026-12-27:仓库建立、项目概览、对话原文存档(含 [1]/[3],由 `raw_ref/chatt1.md` 恢复)、harness 落盘;D08.1 schema 与数据字典;第一批种子;D02 / D04 v0.1;验证轮 1–3
+- ✅ 2026-12-27~28:机构目录 25 家;来源 33 条;SQLite 库 + 知识图谱导出;类目体系;文献综述;瑞典语回源手册;研究方向风险评估;本地双语阅读台 `site/`
+- ✅ 2026-12-28:只读审计与数据层 v0.2(登记区信息全部入库,`validate.py` 硬门通过);16 个研究方向全部完成敏感性定级与准入
+- ✅ 2026-12-29:schema v0.3 迁移(权利字段/版本/枚举/宗教类目改码)+ 重复 ID 弃用;**回源核验轮 1**(36 来源全量重取、52/53 条证据链带逐字引文且比对 0 失败,见 `sources-archives/registry/VERIFY-LOG.md`);风险与敏感性评估 v1.0 + 站点发布门(`site/build.py --publish`)
+- ⏳ 进行中:第一批资料收集(对话 [13] 目标的约 15–50%,逐类见 `tasks/PLAN.md`);人工复核尚未记录(VERIFY-LOG 12 项处置与 RISK-ASSESSMENT v1.0 待审阅);工作尚有未提交部分(`git status`,用户决定暂缓)
+- ⚠️ 已知缺口(以 `data-infrastructure/database/validate.py` 的软警告为权威清单):证据链定位 span 0/53;反向证据检索 1/42;权威 ID 机构 0/25、地点 0/8;来源许可 35/36 unknown;多语言名称表为空;主张全部未挂类目
+- 🔒 对外发布状态:**未达发布门**(`docs/RISK-ASSESSMENT.md` §12:许可未查明 + 人工检查未做);站点与仓库仅限本机使用

@@ -14,24 +14,22 @@
 | INS-000005 | Uppsala University / Uppsala universitet / 乌普萨拉大学 | 大学 | 硕士项目(Level 3) | SRC-000008 | Cultural Heritage and Sustainability 项目,Campus Gotland |
 | INS-000006 | International Union of Geological Sciences (IUGS) / 国际地质科学联合会 | 国际科学组织 | CS02-A(认定机构) | SRC-000001 | 2026 年认定 Lagrelius 收藏 |
 | INS-000007 | 中国地质调查所 / Geological Survey of China | 政府地质机构(历史) | CS02-A/CS03 | SRC-000001(丁文江任所长) | 1918–1923 合作的中方机构;历史档案待调查(对话 [11]) |
-| INS-000008 | 中国科学院古脊椎动物与古人类研究所(IVPP) | 中国科研机构 | CS02-A | 对话 [11](转述,待核实) | 与 UU 的合作(共同指导博士、三维扫描)为 E5 待核实(CLM-000012) |
-| INS-000009 | 周口店遗址(Zhoukoudian) | 考古遗址(UNESCO 世界遗产) | CS02-A | SRC-000001/000003 | 北京人牙齿出土地 |
 
 ## 人物 People(PER-)
 
 | ID | 姓名(EN / ZH / 别名) | 生卒 | 角色 | 相关专题 | 依据 |
 |---|---|---|---|---|---|
-| PER-000001 | Johan Gunnar Andersson / 安特生 / Andersson, Johan Gunnar | 1874–1960(据学术文献,待核) | 瑞典地质学家、考古学家;1914 年受聘中国政府矿业顾问;中瑞合作领导者 | CS01-A/CS02-A/CS03 | SRC-000001/000005 |
-| PER-000002 | Ding Wenjiang / 丁文江 | 1887–1936(待核) | 中国地质学家,地质调查所所长 | CS02-A/CS03 | SRC-000001 |
-| PER-000003 | Otto Zdansky | 1894–1988(待核) | 古生物学家;1921 年发现北京人牙齿;1921 年由乌普萨拉大学古生物学系派往中国 | CS02-A | SRC-000003(Ebbestad & Romgard 2021 为 E2 文献) |
-| PER-000004 | Axel Lagrelius | 待核 | 实业家、瑞典宫廷官员(Intendant of the Royal Court);收藏资助人 | CS02-A | SRC-000001/000003 |
-| PER-000005 | Carl Wiman | 1867–1944(待核) | 乌普萨拉古生物学教授(1938 年照片见 SRC-000002) | CS02-A | SRC-000002 |
-| PER-000006 | Weng Wenhao / 翁文灏 | 1889–1971(待核) | 中国地质学家(对话 [11] 提及) | CS02-A/CS03 | 对话 [11](**Unverified**,CLM-000011;已抓页面未提及) |
+| PER-000001 | Johan Gunnar Andersson / 安特生 / Andersson, Johan Gunnar | 1874–1960 | 瑞典地质学家、考古学家;1914 年受聘中国政府矿业顾问;中瑞合作领导者 | CS01-A/CS02-A/CS03 | SRC-000001/000005 |
+| PER-000002 | Ding Wenjiang / 丁文江 | 1887–1936 | 中国地质学家,地质调查所所长 | CS02-A/CS03 | SRC-000001 |
+| PER-000003 | Otto Zdansky | 1894–1988 | 古生物学家;1921 年发现北京人牙齿;1921 年由乌普萨拉大学古生物学系派往中国 | CS02-A | SRC-000003(Ebbestad & Romgard 2021 为 E2 文献) |
+| PER-000004 | Axel Lagrelius | 1863–1944 | 实业家、瑞典宫廷官员(Intendant of the Royal Court);收藏资助人 | CS02-A | SRC-000001/000003 |
+| PER-000005 | Carl Wiman | 1867–1944 | 乌普萨拉古生物学教授(1938 年照片见 SRC-000002) | CS02-A | SRC-000002 |
+| PER-000006 | Weng Wenhao / 翁文灏 | 1889–1971 | 中国地质学家(对话 [11] 提及);与安特生、丁文江同属中瑞科学合作网络 | CS02-A/CS03 | SRC-000033(检索级;CLM-000011 Partially Verified,2026-12-28 复核) |
 | PER-000007 | Jan Ove R. Ebbestad | 在世 | 进化博物馆研究者;IUGS 颁授典礼出席 | CS02-A | SRC-000002 |
 | PER-000008 | Mats Eriksson | 在世 | 进化博物馆馆长 | CS02-A | SRC-000003 |
 | PER-000009 | Anette Högström | 在世 | 进化博物馆策展人,负责 Lagrelius 收藏 | CS02-A | SRC-000003 |
 | PER-000010 | Orvar Karlbeck | 待核 | 收购人(馆藏扩充来源之一) | CS01 | SRC-000004 |
-| PER-000011 | Gustav VI Adolf | 1882–1973(待核) | 瑞典国王,重要捐赠人 | CS01 | SRC-000004 |
+| PER-000011 | Gustaf VI Adolf / Gustav VI Adolf(异写) / 古斯塔夫六世·阿道夫 | 1882–1973 | 瑞典国王,重要捐赠人 | CS01 | SRC-000004 |
 
 ## 地点 Places(PLC-)
 
@@ -65,7 +63,7 @@
 | INS-000013 | 中国国家博物馆 / National Museum of China | 国家级博物馆 | https://www.chnmuseum.cn/ | 中国端对应机构([3] 七) |
 | INS-000014 | 中国国家图书馆 / National Library of China | 国家图书馆 | https://www.nlc.cn/ | 历史期刊、考察记录(对话 [11]) |
 | INS-000015 | 中国社会科学院考古研究所 / Institute of Archaeology, CASS | 科研机构 | http://kaogu.cssn.cn/ | 中国端考古档案(对话 [11]) |
-| INS-000016 | 中国科学院古脊椎动物与古人类研究所(IVPP) | 科研机构 | http://www.ivpp.cas.cn/ | Lagrelius 当代合作方(CLM-000012 待核实的合作细节) |
+| INS-000016 | 中国科学院古脊椎动物与古人类研究所(IVPP) | 科研机构 | http://www.ivpp.cas.cn/ | Lagrelius 当代合作方(合作细节已核实:CLM-000012,SRC-000021)。规范 ID 为本条;INS-000008 为重复登记,已于 2026-12-29 弃用并重定向至本条(decisions #15) |
 | INS-000017 | 河南省文物考古研究院 | 省级考古机构(1952 年成立,郑州) | 官网 www.hnswwkgyjy.cn 本机不可达;**官方简介页**(河南省文旅厅):https://hct.henan.gov.cn/2022/08-25/2567330.html(200) | 仰韶/考古合作(对话 [11]) |
 | INS-000018 | 仰韶文化博物馆(仰韶村国家考古遗址公园) | 遗址博物馆(三门峡市渑池县) | https://www.yangshaosite.cn/ | 仰韶文化([1] 二) |
 | INS-000019 | 周口店北京人遗址博物馆 / Zhoukoudian Site Museum | 遗址博物馆(北京房山) | https://zkd.cn/(首页为 JS 壳;内容页如 /pc/news/newslist) | 周口店/北京人([1] 二) |
@@ -78,17 +76,17 @@
 
 | ID | 姓名 | 生卒 | 角色 | 依据 |
 |---|---|---|---|---|
-| PER-000012 | Sven Hedin / 斯文·赫定 | 1865–1952(**待核**) | 瑞典探险家;1927–1935 中瑞西北科学考查团瑞方团长 | SRC-000023 |
-| PER-000013 | Folke Bergman | 待核 | 西北考查团瑞典考古学家;额济纳汉简发现者 | SRC-000023 |
-| PER-000014 | Thorild Wulff | 1877–1917(**待核**) | 瑞典植物学家;Röhsska 中国收藏采集之旅领队 | SRC-000026 |
-| PER-000015 | Jean Eric Rehn | 待核 | 中国宫室内设计(Adelcrantz 重建时期) | SRC-000022(据王室页语境) |
-| PER-000016 | Carl Fredrik Adelcrantz | 待核 | 1763 年后中国宫重建建筑师 | SRC-000022 |
+| PER-000012 | Sven Hedin / 斯文·赫定 | 1865–1952 | 瑞典探险家;1927–1935 中瑞西北科学考查团瑞方团长 | SRC-000023 |
+| PER-000013 | Folke Bergman | 1902–1946 | 西北考查团瑞典考古学家;额济纳汉简发现者 | SRC-000023 |
+| PER-000014 | Thorild Wulff | 1877–1917 | 瑞典植物学家;Röhsska 中国收藏采集之旅领队 | SRC-000026 |
+| PER-000015 | Jean Eric Rehn | 1717–1793 | 中国宫室内设计(Adelcrantz 重建时期) | SRC-000022(据王室页语境) |
+| PER-000016 | Carl Fredrik Adelcrantz | 1716–1796 | 1763 年后中国宫重建建筑师 | SRC-000022 |
 | PER-000017 | Qin-Qin Shi / 石琴琴(**中文名待核**) | 在世 | IVPP 研究者;2024 秋在乌普萨拉 3D 扫描羚羊头骨 | SRC-000021 |
 | PER-000018 | Danhui Sun | 在世 | IVPP 犀牛专家;拍摄 100+ 标本 | SRC-000021 |
 | PER-000019 | Benjamin Kear | 在世 | 进化博物馆策展人/研究者;中瑞联合项目(CSC 资助) | SRC-000021 |
 | PER-000020 | Jan Romgard | 在世 | 斯德哥尔摩大学汉学家/科学史家;与 Ebbestad 合著 Otto Zdansky 传记 | SRC-000021 |
 | PER-000021 | Bai Wanyu / 白万玉 | 待核 | 原为厨师/马夫,发现多处遗址并直接参与安特生考古 | SRC-000019 |
-| PER-000022 | Gösta Montell | 1899–1975(**待核**) | 民族志学家;西北考查团收藏的主要采集者(据馆方展介转述) | SMVK-EM 展介(检索级) |
+| PER-000022 | Gösta Montell | 1899–1975 | 民族志学家;西北考查团收藏的主要采集者(据馆方展介转述) | SMVK-EM 展介(检索级) |
 
 ### 机构补充
 
@@ -120,3 +118,22 @@
 | Osvald Sirén | 1879–1966 | Q733791 |
 | Axel Lagrelius | 1863–1944 | Q18580354 |
 | Gustaf VI Adolf | 1882–1973 | Q52878 |
+
+## 补登(2026-12-28 复核轮)
+
+> 复核发现:下文「生卒年核实」表已列 Osvald Sirén,人物表却无对应实体;而其雕塑收藏(CLM-000029)、摄影档案(CLM-000105)与研究方向 THS-15 均以其为核心,故补登。
+
+| ID | 姓名 | 生卒 | 角色 | 相专题 | 依据 |
+|---|---|---|---|---|---|
+| PER-000023 | Osvald Sirén / 喜仁龙(通行中文译名,待核) | 1879–1966 | 瑞典艺术史家;远东文物博物馆中国雕塑收藏主要征集人(1929–30 年第三次东亚之行购入约 30 件重要雕塑,CLM-000029);中国摄影与研究档案(A05,CLM-000105) | CS01-C | SRC-000024;SRC-000030 |
+| PER-000024 | Mattias Legnér | 在世(生年待核) | UU 文化遗产与可持续性硕士项目协调员;保护学研究者(可持续遗产管理、建筑遗产、教堂能源) | SRC-000008, SRC-000043 |
+
+## 已弃用 ID(deprecated · 2026-12-29,decisions #15)
+
+> **弃用** = 旧 ID 保留可解析(既有引用不断链),但不再用于新记录;规范 ID 见「重定向」列。机器执行:`data-infrastructure/database/seed.yaml` 中的 `alias_of` 关系;`load.py` 给旧 ID 的描述加「已弃用」前缀并把类目转给规范 ID;`validate.py` 禁止旧 ID 出现在事件参与、收藏归属、地点层级等位置。
+
+| ID | 名称(弃用) | 类型 | 原相专题 | 依据 | 重定向 → | 弃用原因 |
+|---|---|---|---|---|---|---|
+| INS-000008 | 中国科学院古脊椎动物与古人类研究所(IVPP) | 中国科研机构 | CS02-A | SRC-000015;SRC-000021 | **INS-000016** | 同一机构重复登记;规范 ID 取有官网来源者(SRC-000015)。与 UU 的合作事实见 CLM-000012 |
+| INS-000009 | 周口店遗址(Zhoukoudian) | 考古遗址(UNESCO 世界遗产) | CS02-A | SRC-000001/000003 | **PLC-000005** | 地点误登记为机构;同一实体已登记为地点 |
+

@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="研究方向风险评估" data-title-en="Risk Assessment">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>研究方向风险评估 / Risk Assessment · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html" class="active"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">docs/RISK-ASSESSMENT.md</span><div class="doc-title"><span class="i18n-zh">研究方向风险评估</span><span class="i18n-en">Risk Assessment</span></div><div class="doc-sum"><span class="i18n-zh">各方向的风险评估与规避措施(政治、民族、宗教等敏感议题)</span><span class="i18n-en">Risk register for research directions with mitigations</span></div></div>
+<article class="doc">
+<h1 id="研究方向风险评估-research-direction-risk-assessment">研究方向风险评估 / Research-Direction Risk Assessment</h1>
+<blockquote>
+<p><strong>版本 Version:</strong> v1.0 · 2026-12-29(新增 §8 内容级风险登记、§9 扩展风险类别 R1–R9、§10 受众差异、§11 各方向剩余风险、§12 发布门清单、§13 待用户决定、§14 方法与局限;v0.2 2026-12-28 新增 §3.1 矩阵补全、§3.2 准入规则、§7.1 收紧说明;v0.1 同日)
+<strong>目的 Purpose:</strong> 对项目做<strong>充分的风险与敏感性评估</strong>,目标是:让研究<strong>只陈述可核实事实、只做学术评价</strong>,<strong>不触及政治、民族/种族、宗教、历史定性、领土主权表述等敏感议题</strong>,同时把法律权利、个人数据、学术诚信、术语翻译、数据安全与受众误读等非政治性风险一并管住。本文件本身不做任何政治判断,只指出「哪些内容在学术语境中可能被读作敏感,以及如何以纯学术方式安全处理」。
+<strong>性质 Status:</strong> 本文件是 <strong>agent 起草的提议稿</strong>,不是结论;§13 所列事项须由用户决定,决定记入 <code>.harness/decisions.md</code>。
+<strong>依据 Basis:</strong> 对话 [5] 的三条原则(历史真实性优先、实物与实践优先、开放性优先)与 [11] 的「不预设掠夺、不预设对称、逐案例考察」;E1–E5 证据等级与「事实/解释/评价/法律主张/规范建议分列」纪律([9] 7.2 / [13] 10.1)。</p>
+</blockquote>
+<hr />
+<h2 id="1-评估方法-method">1. 评估方法 / Method</h2>
+<ul>
+<li><strong>等级:</strong> 低 / 中 / 高,按「被误读或卷入争议的可能性 × 影响范围」估定;等级为高者须<strong>先经用户确认再推进</strong>。</li>
+<li><strong>三类敏感面:</strong> ① 历史定性类(殖民语境、归属/归还、战争时期);② 身份类(民族/族裔、宗教、在世人物);③ 国家关系类(双边叙事、现行政策)。</li>
+<li><strong>通用结论先行:</strong> 本项目的大多数方向(保护科学、数字化、建筑史、贸易物质文化)处于低风险区;风险集中在少数几个主题上,<strong>通过「只述事实 + 不做规范判断 + 人类门」即可规避</strong>,不必放弃任何方向,但须调整表述与范围。</li>
+</ul>
+<h2 id="2-总体原则所有方向通用-overall-principles">2. 总体原则(所有方向通用)/ Overall Principles</h2>
+<ol>
+<li><strong>只陈述可核实事实(E1–E3),不发表规范性立场。</strong> 例如:可以说「1950 年代初某批材料依协议运回中国(来源:… )」,不写「应当/不应当如何归属」。</li>
+<li><strong>不比较、不评价两国的制度、政策与人物。</strong> 项目只做「遗产—收藏—保护」层面的学术工作。</li>
+<li><strong>敏感表述必须带引号并标明出处</strong>,即「直接引述文献」而非「本项目的判断」。</li>
+<li><strong>民族/宗教称谓用学术通称与社群自称,不加标签性形容词。</strong></li>
+<li><strong>在世人物只用其公开资料</strong>(公开新闻、公开职务),不写任何非公开信息。</li>
+<li><strong>论文、网站、数据库公开发布前,敏感段落经用户(人类门)复核。</strong></li>
+</ol>
+<h2 id="3-风险矩阵-risk-matrix方向-敏感面">3. 风险矩阵 / Risk Matrix(方向 × 敏感面)</h2>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>主要敏感面</th>
+<th>等级</th>
+<th>一句话规避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>方向二 Lagrelius 保护与数字遗产</td>
+<td>归属协议的历史表述</td>
+<td><strong>低</strong></td>
+<td>只述协议与事实,不评「应然」</td>
+</tr>
+<tr>
+<td>方向四 中国宫</td>
+<td>Chinoiserie 的文化解读</td>
+<td><strong>低</strong></td>
+<td>按建筑与保护史研究,不做意识形态解读</td>
+</tr>
+<tr>
+<td>方向五 东印度公司贸易</td>
+<td>贸易史(保护性前提「与鸦片贸易无涉」<strong>未核实</strong>,登记为 CLM-000109;已登记原文仅称进口茶、丝、瓷等;2026-12-29 定向检索:档案索引唯一鸦片记载处于荷兰公司语境,不足以下定论,见 §8 C-09)</td>
+<td><strong>低</strong>(前提待核)</td>
+<td>限茶、丝、瓷与外销瓷,不展开其他贸易品;前提核实前不得写入论文</td>
+</tr>
+<tr>
+<td>方向六 数字化/AI</td>
+<td>图像权与数据伦理</td>
+<td><strong>低</strong></td>
+<td>遵守馆方使用条款(项目 10.3 已列)</td>
+</tr>
+<tr>
+<td>方向一 安特生收藏来源研究</td>
+<td>1920s 采集的殖民语境、分配协议</td>
+<td><strong>中</strong></td>
+<td>遵循对话 [11] 原则:不预设掠夺、不否认权力差异、逐案例考察;聚焦档案与数字化方法</td>
+</tr>
+<tr>
+<td>方向三 Röhsska 来源研究</td>
+<td>同上(采集史伦理)</td>
+<td><strong>中</strong></td>
+<td>只做馆藏档案与来源记录研究,不对历史人物做道德评价</td>
+</tr>
+<tr>
+<td>新方向 E 仰韶对证</td>
+<td>中国现代考古学起源叙事</td>
+<td><strong>中</strong></td>
+<td>以档案与双方文献为准,不做「谁奠基」的排他性断言</td>
+</tr>
+<tr>
+<td>新方向 B 瑞典火柴工业史</td>
+<td>JACAR 档案属战时(1941–42)卷宗;中外企业竞争史</td>
+<td><strong>中</strong></td>
+<td>限经济史/工业遗产技术面,不使用战时政治定性</td>
+</tr>
+<tr>
+<td>新方向 I 宗教艺术(道教/佛教)</td>
+<td>少数民族(瑶族)宗教实践、宗教图像</td>
+<td><strong>中</strong></td>
+<td>图像志与物质文化角度;不评教义;尊重社群称谓与文化权利</td>
+</tr>
+<tr>
+<td>赫定(Hedin)线</td>
+<td>赫定个人的历史政治关联(有专门学术研究讨论)</td>
+<td><strong>中高</strong></td>
+<td>只研究收藏与考察史;不涉及其个人政治立场;或整体避开人物评价</td>
+</tr>
+<tr>
+<td>新方向 A 比较治理(归还)</td>
+<td>归还/流失文物是高度争议议题</td>
+<td><strong>高</strong></td>
+<td>只做制度史与文献比较;不评估「应否归还」;建议仅作论文的框架性背景,不作立场议题</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>翁文灏线附注:翁是重要科学家,亦有后世政治履历。项目<strong>只研究其地质科学贡献与档案往来</strong>,不涉其政治生涯。周口店/北京人主题一律用学术名 <em>Homo erectus pekinensis</em>,避免人种学敏感措辞。</p>
+</blockquote>
+<h3 id="31-矩阵补全2026-12-28">3.1 矩阵补全(2026-12-28)</h3>
+<blockquote>
+<p>v0.1 矩阵未覆盖 <code>docs/THESIS-DIRECTIONS.md</code> §5.2 的候选 C、D、F、G、H,本次补评。全部 16 个方向的逐行等级、准入与范围限制,以 <code>sources-archives/registry/CLM.md</code>「敏感性筛查」表为准;该表由 <code>data-infrastructure/database/validate.py</code> 作硬门校验(中高 / 高必须「不纳入」,中必须「限定子课题」)。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>主要敏感面</th>
+<th>等级</th>
+<th>一句话规避</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>候选 C 《中国古生物志》与科学出版网络(THS-9)</td>
+<td>无明显敏感面</td>
+<td><strong>低</strong></td>
+<td>科学史与出版史</td>
+</tr>
+<tr>
+<td>候选 D Gripsholm 餐具组对象传记(THS-10)</td>
+<td>无明显敏感面(王室收藏流转史属常规档案研究)</td>
+<td><strong>低</strong></td>
+<td>器物材料、工艺与保护</td>
+</tr>
+<tr>
+<td>候选 F 周口店与科学记忆(THS-12)</td>
+<td>战时遗失的责任叙述;人类遗存的称谓</td>
+<td><strong>中</strong></td>
+<td>一律用 <em>Homo erectus pekinensis</em> 学术名;只做馆藏与保护史</td>
+</tr>
+<tr>
+<td>候选 G 当代中瑞合作的观察(THS-13)</td>
+<td>在世人物;当代双边机构关系</td>
+<td><strong>中</strong></td>
+<td>只述公开报道的合作事实;不评述机构关系</td>
+</tr>
+<tr>
+<td>候选 H 瑞典三馆可持续管理比较(THS-14)</td>
+<td>若扩展为两国制度比较则触红线 5</td>
+<td><strong>低</strong></td>
+<td>限瑞典境内机构之间</td>
+</tr>
+</tbody>
+</table>
+<h3 id="32-准入规则2026-12-28依用户指令确保研究方向不触碰敏感话题">3.2 准入规则(2026-12-28,依用户指令「确保研究方向不触碰敏感话题」)</h3>
+<ol>
+<li><strong>低</strong> → 可登记为论文主方向或子课题。</li>
+<li><strong>中</strong> → 只能作为低级主方向之下的<strong>限定子课题</strong>,并须满足该行的范围限制;不单独成题。</li>
+<li><strong>中高 / 高</strong> → <strong>不纳入</strong>论文方向;仅保留登记区中的事实记录。</li>
+<li>任何方向先在筛查表定级,再进入 <code>docs/THESIS-DIRECTIONS.md</code> 的推荐位;未定级者不得进入。</li>
+<li><strong>保护性前提必须核实。</strong> 规避句所依赖的事实前提(如「瑞典公司贸易以茶、丝、瓷为主」)在核实前不得当作事实使用。v0.1 §3 方向五一栏的「与鸦片贸易无涉」无来源,已登记为 <strong>CLM-000109(Unverified)</strong>。</li>
+</ol>
+<blockquote>
+<p>结果:16 个方向中,可作主方向 7(THS-2、4、5、6、9、10、14)、限定子课题 7(THS-1、3、8、11、12、13、15)、不纳入 2(THS-7 比较治理、THS-16 赫定线)。放宽或收紧任一行须由用户决定并记入 <code>.harness/decisions.md</code>。</p>
+</blockquote>
+<h2 id="4-逐方向详析-direction-by-direction-notes">4. 逐方向详析 / Direction-by-Direction Notes</h2>
+<h3 id="41-方向二首推-lagrelius-低风险注意两处表述">4.1 方向二(首推)· Lagrelius —— 低风险,注意两处表述</h3>
+<ul>
+<li><strong>可安全写:</strong> 收藏规模、运输史、IUGS 认定、保护现状与基础设施挑战(均已 E3 核实)、数字化与联合培养事实。</li>
+<li><strong>注意:</strong> ①「1920s 协议」只述其存在与可见条款(如「科学描述过的化石存乌普萨拉」),不写「该协议是否公平/是否应重议」;② 中方参与者角色(丁文江、翁文灏等)按双方文献客观呈现贡献,<strong>不评价任何人</strong>。</li>
+<li><strong>表述示例(安全):</strong> 「1918–1923 年间 800 余箱化石依中瑞政府合作协定运抵乌普萨拉(IUGS;UU,访问 2026-12-27)。」——纯事实句。</li>
+</ul>
+<h3 id="42-方向一三安特生röhsska-来源研究-中风险原则已内置">4.2 方向一/三(安特生、Röhsska 来源研究)—— 中风险,原则已内置</h3>
+<ul>
+<li>对话 [11] 已确立并被本项目采用的方法论就是风险护栏:「不能把所有跨国收藏简单归为殖民掠夺,或反过来因为存在合作协议就认为不存在权力差异;需要逐个案例分析其历史条件、参与者、协议、执行过程及后续管理。」</li>
+<li><strong>写作纪律:</strong> 采用「描述性语言」——「1920–1924 年调查、1925/1926 年协议、材料分配」;避免「掠夺/窃取/罪责」等词(除非直接引述某一文献并加引号注明)。</li>
+<li>来源研究(provenance)本身是中性的学术方法;把论文落点放在<strong>档案重建与数字化方法</strong>(Antiquity 2026 的方向),天然处于安全区。</li>
+</ul>
+<h3 id="43-新方向-a比较治理-高风险建议降级使用">4.3 新方向 A(比较治理)—— 高风险,建议<strong>降级使用</strong></h3>
+<ul>
+<li>归还(repatriation)议题本身不禁止研究,但它极易被读出立场。<strong>建议:</strong> 不把「应否归还」作为论文问题;只把「1950 年代已发生的归还事件」作为<strong>事实案例</strong>记录(已有 E3 来源),把比较研究限定在<strong>制度史描述</strong>(各协议的条款、执行、记录),结论止于「三种形态并存」的观察,不作价值排序。</li>
+</ul>
+<h3 id="44-新方向-b瑞典火柴-中风险范围控制">4.4 新方向 B(瑞典火柴)—— 中风险,范围控制</h3>
+<ul>
+<li>已核实的 JACAR 档案(B02032937000)本身是 1941–42 年「战时利益保护」卷宗,<strong>不展开、不评论其政治背景</strong>;研究只取其中瑞典公使馆备忘录的经济事实(1915 年入华、1928 年购厂、1931 年改组)。</li>
+<li>中文学术文献(刘鸿生与民族火柴工业)涉及中外企业竞争,属经济史范畴,可引;但<strong>不做「外资压迫/民族工业抗争」的定性叙事</strong>,只述关税数字与市场事实(均带出处)。</li>
+</ul>
+<h3 id="45-新方向-i宗教艺术-中风险两条纪律">4.5 新方向 I(宗教艺术)—— 中风险,两条纪律</h3>
+<ul>
+<li>瑶族道教仪式画:称谓用「瑶族(Iu Mien)」学术通称;研究限定在<strong>图像志、材质、入藏史</strong>;不评述信仰内容本身;如涉及社群,尊重其文化权利与表述。</li>
+<li>佛教雕塑:纯艺术史/收藏史领域,风险低;不涉教义评价。</li>
+<li>当代瑞典道教组织「缺席」问题(QST-000006):可作为中性学术问题(如「未检索到公开注册组织」),<strong>不解释、不评论其原因</strong>。</li>
+</ul>
+<h3 id="46-赫定线-中高风险建议只谈收藏不谈其人">4.6 赫定线 —— 中高风险,建议「只谈收藏,不谈其人」</h3>
+<ul>
+<li>赫定收藏的实体材料(E3 已核实)完全可用;<strong>赫定本人的历史政治关联不在本项目研究范围</strong>,若被问及,只引用既有学术文献的存在(Danielsson 2012 等)而不转述评价。</li>
+</ul>
+<h3 id="47-其余方向四五六当代合作-低风险常规注意">4.7 其余方向(四/五/六/当代合作)—— 低风险,常规注意</h3>
+<ul>
+<li>图像权:博物馆图像的使用条款(CC0/CC BY/保留)逐条记录(项目 10.3 已在 schema 中)。</li>
+<li>在世人物(策展人、研究者、博士生):只用公开新闻;引述时保持原意。</li>
+<li>当代合作(方向 G):只述公开报道的合作事实,不评述机构关系。</li>
+</ul>
+<h2 id="5-通用红线清单-red-linesnever">5. 通用红线清单 / Red Lines(Never)</h2>
+<ol>
+<li>❌ 不对历史事件、人物、政权作政治定性或道德宣判。</li>
+<li>❌ 不就「文物应否归还、归属谁」发表规范性结论。</li>
+<li>❌ 不使用「掠夺 / 殖民罪责 / 窃取」等定性词汇(直接引述文献并加引号者除外)。</li>
+<li>❌ 不以民族/种族/宗教标签评价任何人群;称谓用学术通称与社群自称。</li>
+<li>❌ 不比较、不评价中瑞两国制度、政策与人员的优劣。</li>
+<li>❌ 不写入在世人物的非公开信息。</li>
+<li>❌ 不传播未经 E1–E3 核实的敏感史实(一律按 E5 待核实标注)。</li>
+<li>❌ 不在双语互译中改变立场、范围与情态(译文与原文同守红线;M4.10)。</li>
+<li>❌ 不把「机器生成的评估」当作结论发布——本文件与所有评估均为<strong>提议</strong>,发布前须人类复核。</li>
+</ol>
+<h2 id="6-保障机制-safeguards已在项目中运行">6. 保障机制 / Safeguards(已在项目中运行)</h2>
+<table>
+<thead>
+<tr>
+<th>机制</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>E1–E5 证据等级 + 状态机</td>
+<td>敏感史实不核实不升级;线索按 E5 标注</td>
+</tr>
+<tr>
+<td>事实 / 解释 / 评价 / 法律主张 / 规范建议分列</td>
+<td>「评价」与「事实」永不混写</td>
+</tr>
+<tr>
+<td>对话 [5] 三原则 + [11] 不对称原则</td>
+<td>不预设结论、不强求对称、逐案例考察</td>
+</tr>
+<tr>
+<td>人类门(M0.8)</td>
+<td>论文、网站、数据库对外发布前由用户复核</td>
+</tr>
+<tr>
+<td>瑞典语回源手册(docs/SWEDISH-SOURCES.md)</td>
+<td>引用回源可查,避免转述失真引发歧义</td>
+</tr>
+<tr>
+<td>台账与门禁(.harness)</td>
+<td>修改留痕、可回溯</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-结论-conclusion">7. 结论 / Conclusion</h2>
+<p><strong>所有已核实方向均可在上述纪律下安全推进</strong>,无需放弃任何一条;<strong>新方向 A(比较治理)建议降级为背景框架</strong>,赫定线建议「只谈收藏、不涉其人」。风险最高的工作不是选哪个方向,而是<strong>表述方式</strong>——本项目「只述事实、不做规范判断、评价与事实分列」的既有纪律,正是把敏感议题挡在学术安全区之外的那道门。</p>
+<blockquote>
+<p>本文件为 v0.1 提议稿;每条红线的适用边界、以及新方向的取舍,由用户最终确认后写入 <code>.harness/decisions.md</code>。</p>
+</blockquote>
+<h3 id="71-2026-12-28-收紧说明">7.1 2026-12-28 收紧说明</h3>
+<p>v0.1 结论「无需放弃任何一条」的前提是「所有方向都可在纪律下推进」。依用户 2026-12-28 指令,准入改为分级制(§3.2):<strong>高 / 中高方向不纳入</strong>,中级方向只作限定子课题。v0.1 对新方向 A 的「降级为背景框架」据此收紧为「不纳入」;赫定线同理。决定记录见 <code>.harness/decisions.md</code> #9。</p>
+<hr />
+<h2 id="8-内容级风险登记-content-level-risk-register2026-12-29">8. 内容级风险登记 / Content-level Risk Register(2026-12-29)</h2>
+<blockquote>
+<p>§3 的矩阵按「方向」定级;本节下沉到<strong>仓库里实际存在的具体内容</strong>。位置由 <code>data-infrastructure/database/validate.py</code> 的敏感性术语扫描给出(行号为 2026-12-29 扫描时;文件改动后会漂移,以术语为准)。扫描只报位置、不作判定——每一行是否成问题,须人读语境。</p>
+<p><strong>等级口径:</strong> 「前」= 现状下被断章取义或引发争议的可能性 × 影响;「后」= 执行「处置」后的<strong>残余风险</strong>。残余风险不为「低」的条目,对外发布前必须经用户逐条过目(§12)。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>位置</th>
+<th>内容</th>
+<th>风险类别</th>
+<th>可能的误读</th>
+<th>现有控制</th>
+<th>处置</th>
+<th>前 → 后</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C-01</td>
+<td><code>registry/CLM.md</code>(CLM-000024 行)、<code>registry/SRC.md</code>(SRC-000029 题名)</td>
+<td>JACAR 案卷标题「５．在支敵性商社ニ於ケル瑞典人ノ利益保護ニ関スル件…」</td>
+<td>R1 历史定性(战争用语)</td>
+<td>「在支」「敵性」是战时日本官方档案对中国及盟国的蔑称/敌对用语,出现在中文页面里会被读作仓库自身的用语</td>
+<td>目前仅在登记区原样著录档案题名</td>
+<td><strong>只作档案标识引用</strong>:题名保持日文原文并置于引号内,首次出现处加注「案卷标题为战时日本外务省原始著录,含当时的敌对称呼,仅作档案标识引用,不代表本项目用语」;叙述文字用中性描述(「1941–42 年日本外务省关于在华瑞典利益的卷宗」)</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-02</td>
+<td><code>docs/CHINA-SWEDEN-HERITAGE.md</code>(赫定收藏段)、<code>registry/CLM.md</code>(CLM-000023)、<code>registry/INS-PER.md</code>(INS-000024「中央研究院(台北)」)、<code>registry/SRC.md</code>(SRC-000023 备注)</td>
+<td>额济纳汉简「辗转后存台北中央研究院」;来源原文为「repatriated to China, but in that case to Taiwan … the Chinese Academy of Science in Taipei」</td>
+<td>R3 领土/主权表述</td>
+<td>涉台机构的称谓与「归还到哪里」的说法,在不同读者群里都是高敏感点;「repatriated … to Taiwan」这类直译极易被读出政治含义</td>
+<td>事实有 E3 来源;未加措辞规则</td>
+<td>统一写法:<strong>「现藏于台北的中央研究院(Academia Sinica)」</strong>,只述「现存地点与机构」;不写「归还台湾/运台」之类动作性表述;需要交代流转时直接引用来源英文原句并加引号;机构实体名用「Academia Sinica(中央研究院)」,地点字段记台北,不作任何地位性说明</td>
+<td>中 → 低-中(称谓习惯因受众而异,须人工复核)</td>
+</tr>
+<tr>
+<td>C-03</td>
+<td><code>docs/LITERATURE-REVIEW.md</code>(三条文献题名含 Xinjiang)</td>
+<td>文献题名中的「Xinjiang」</td>
+<td>R3 领土/主权表述</td>
+<td>题名本身是地名,风险低;但若正文展开考查团在新疆的活动,即进入赫定线(THS-16,已不纳入)</td>
+<td>赫定线不纳入;题名逐字著录</td>
+<td>维持:<strong>题名逐字引用,不翻译、不改写</strong>;正文不对该地区作任何评述</td>
+<td>低 → 低</td>
+</tr>
+<tr>
+<td>C-04</td>
+<td><code>registry/CLM.md</code>(CLM-000032、CLM-000110)、<code>docs/CHINA-SWEDEN-HERITAGE.md</code>(赫定收藏佛教线)、<code>docs/LITERATURE-REVIEW.md</code>、<code>data-infrastructure/taxonomy.md</code>(RLG-BUD-02)</td>
+<td>赫定收藏中的藏文书籍写本、「ethnographic/Buddhist collections」;「铜鎏金文殊菩萨像、唐卡」(未核实)</td>
+<td>R2 宗教 / R3</td>
+<td>藏传佛教内容在部分读者语境中被读作宗教或地域议题;未核实的「以呈现藏传佛教为目的」一旦被引用,会放大这一读法</td>
+<td>未核实部分已于 2026-12-29 拆出为 CLM-000110(Unverified)</td>
+<td>只做<strong>书籍与写本的语种构成、收藏史</strong>描述;未核实的具体物件在目录核实前不得进入任何叙述;「藏传佛教」为学术通称,可保留,不加任何评价性形容词</td>
+<td>中 → 低-中</td>
+</tr>
+<tr>
+<td>C-05</td>
+<td><code>registry/CLM.md</code>(CLM-000030、QST-000007)、<code>docs/CHINA-SWEDEN-HERITAGE.md</code>(瑶族仪式画段)、<code>docs/THESIS-DIRECTIONS.md</code>(方向 I)</td>
+<td>瑶族(Iu Mien)道教仪式画;研究问题「能否纳入中瑞(及瑶族)三方遗产叙事」</td>
+<td>R2 民族/宗教</td>
+<td>少数民族宗教实践的描写;「三方遗产叙事」的提法可能被读作对族裔身份的政治化使用</td>
+<td>方向 I 限定为图像志与材质研究</td>
+<td>称谓用「瑶族(Iu Mien)」(学术通称 + 社群自称);研究限于<strong>图像志、材质、入藏史</strong>;QST-000007 改写为收藏与数字化问题(「该组文物的当代归属与数字公开程度」),删去「三方遗产叙事」提法;若公开图像,先核馆方条款并考虑社群意愿</td>
+<td>中 → 低-中</td>
+</tr>
+<tr>
+<td>C-06</td>
+<td><code>registry/CLM.md</code>(CLM-000005、CLM-000108)、SRC-000001/000003 摘要</td>
+<td>北京人牙齿;「北京人主收藏二战期间失踪」</td>
+<td>R1 历史定性</td>
+<td>「国宝流失」「被窃」类民族主义叙事会把「失踪」读成有责任方的行为;人类遗存的研究伦理</td>
+<td>只述事实;用学术名</td>
+<td>保持:用 <em>Homo erectus pekinensis</em>;「失踪」只作为有来源的事实句,不作责任归属;不使用「国宝」「流失」等词;涉人类遗存的采样/影像须另守馆方与研究伦理规范</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-07</td>
+<td><code>registry/CLM.md</code>(CLM-000020)、<code>docs/CHINA-SWEDEN-HERITAGE.md</code>(多处「归还」)</td>
+<td>1927–35 考古材料「依协议于 1950 年代初分批归还中国」</td>
+<td>R1 历史定性</td>
+<td>归还/归属是争议议题(THS-7 已不纳入)</td>
+<td>红线 2;只作事实案例</td>
+<td>保持:描述性语言 + 来源引文;「归还」仅用于已发生且有来源的事件,不用于任何「应否」句式;「获准留在瑞典」保留来源表述</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-08</td>
+<td><code>docs/PROJECT_OVERVIEW.md</code>(方法论原则段)</td>
+<td>「也不把所有跨国收藏简单归为殖民掠夺…」</td>
+<td>R1</td>
+<td>无(这是方法论原则的否定句)</td>
+<td>—</td>
+<td>保持:该表述是对话 [11] 原则的引述,继续只在方法论部分出现</td>
+<td>低 → 低</td>
+</tr>
+<tr>
+<td>C-09</td>
+<td><code>registry/CLM.md</code>(CLM-000109)、本文件 §3</td>
+<td>「不涉及鸦片贸易」保护性前提</td>
+<td>R1 / R4</td>
+<td>前提若不成立,方向五立即升为中级</td>
+<td>已登记为 Unverified;硬门禁止写入论文;<strong>2026-12-29 定向检索</strong>(已落库为 SRC-000036):数字化档案主题索引中 opium 词条仅一处,唯一关联文档 H 22:9 的鸦片段落处于荷兰东印度公司/巴达维亚语境,索引未见瑞典航次鸦片记载——但索引覆盖不全,「无记载」≠「未涉」;「以茶丝瓷为主」的「为主」强度亦超出已登记原文</td>
+<td>保持:前提核实前不得写入论文;(a) 待 Kjellberg 货舱表或 Warwick 拍卖目录(E1)补强,(b) 待同上及广州商馆档案、中文学术文献</td>
+<td>低(待核) → 待定</td>
+</tr>
+<tr>
+<td>C-10</td>
+<td><code>registry/CLM.md</code>(CLM-000012 等行)、<code>registry/INS-PER.md</code>(PER-000007–010、017–021)</td>
+<td>在世或生卒未详的具名人物 7 人(策展人、研究者、博士生、博士后)</td>
+<td>R2 在世人物 / R5 个人数据</td>
+<td>把学术合作者姓名与机构关系放入公开可检索的数据库;学生身份者的姓名更敏感</td>
+<td>红线 5、6:只用公开报道信息</td>
+<td>登记区可保留来源中出现的姓名与职务(带出处);<strong>对外叙述中尽量以角色代称</strong>(「IVPP 的一位研究者」),学生/博士后不具名;不记录任何联系方式、社交账号;中文名未经本人或权威来源确认者只写拼音</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-11</td>
+<td><code>docs/STUDY-PLAN.md</code>(联系人行)</td>
+<td>项目协调员的工作邮箱</td>
+<td>R5 个人数据</td>
+<td>在第三方站点发布他人工作邮箱,无必要性(GDPR/PIPL 下的最小化原则);且属硕士项目申请事务,不在本项目范围</td>
+<td>无</td>
+<td><strong>从可发布内容中移除</strong>:改为指向官方项目页;该文件已整体标为「不对外发布」(C-13)</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-12</td>
+<td><code>site/build.py</code>(chat-archive、chat-original 两页)</td>
+<td>两份 ChatGPT 对话全文(4,379 行,含大量 E5 未核实表述)被编成站点页面</td>
+<td>R5 学术诚信(AI 生成内容)</td>
+<td>读者把 AI 生成的表述当作本项目的研究结论引用;其中已被证伪或更正的内容(如题名误录、CLM-000032)仍以旧貌出现</td>
+<td><code>raw_ref/</code> 为只读原始资料;E5 标注只在别处</td>
+<td>两页标 <code>publish: False</code>:本地可读并带横幅,<strong>对外构建不生成</strong>;对话仅作为「研究过程的原始记录」留在仓库,任何对外文档引用其中内容时必须标 E5 并指向对应的主张编号</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-13</td>
+<td><code>site/build.py</code>(agents 页)、<code>AGENTS.md</code></td>
+<td>工作手册含本机绝对路径、用户名、本地代理地址</td>
+<td>R7 信息安全(低烈度)</td>
+<td>运维细节外泄(无凭据,但无必要公开)</td>
+<td>无</td>
+<td>标 <code>publish: False</code>;对外文档不复制这些路径</td>
+<td>低-中 → 低</td>
+</tr>
+<tr>
+<td>C-14</td>
+<td>全仓库(160 处)</td>
+<td>「远东文物博物馆 / Museum of Far Eastern Antiquities / Östasiatiska museet」</td>
+<td>R6 术语</td>
+<td>「远东 / Far East」是历史上的欧洲中心地名,部分读者视其过时</td>
+<td>—</td>
+<td>这是馆方官方英文名,予以保留;首次出现处三名并列并加注「馆方官方名称,本仓库沿用其官方名称,不表示地理或文化立场」;中文叙述可优先用瑞典文名 + 通行中译</td>
+<td>低 → 低</td>
+</tr>
+<tr>
+<td>C-15</td>
+<td><code>registry/CLM.md</code>(CLM-000003、000006、000007)</td>
+<td>「中国以外最大的……收藏」</td>
+<td>R1 / R8 受众</td>
+<td>「最大」类最高级表述容易被两边读者分别读成「流散之巨」或「收藏之雄」</td>
+<td>均为机构/登记机构的表述</td>
+<td>一律<strong>归属化引用</strong>:「据 IUGS 登记页 / 据馆方页面」,不作为本项目自己的排序结论;同时注明统计口径(件数 vs 标本数,见 CLM-000012)</td>
+<td>低 → 低</td>
+</tr>
+<tr>
+<td>C-16</td>
+<td><code>registry/CLM.md</code>(CLM-000011、000108)、SRC-000032(题名「…the Discovery of the Yangshao Culture by Johan Gunnar Andersson」)、SRC-000033</td>
+<td>「安特生发现仰韶」与「谁奠定中国考古学」叙事</td>
+<td>R1 历史定性 / R8</td>
+<td>把一人一国的「发现者」叙事读成对中国学者贡献的贬抑</td>
+<td>方向 E(THS-11)限定为双方文献对证</td>
+<td>写法:<strong>遗址的发现</strong>与<strong>学科的建立</strong>分开表述;按来源原句呈现「Andersson and his Chinese colleagues」「planned in collaboration with Ding Wenjiang … and his successor Weng Wenhao」;不使用「中国考古学之父」类头衔;标题逐字引用</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-17</td>
+<td><code>registry/CLM.md</code>(CLM-000024)</td>
+<td>1928 年瑞典火柴公司「收购上海日资燧生厂」;卷宗属「敌性商社」权益保护类</td>
+<td>R1</td>
+<td>战时「敌产」语境</td>
+<td>方向 B 限定为经济史</td>
+<td>保持:只写交易事实(时间、对象、对价如来源有载),不用「敌产」「接收」等词;卷宗题名按 C-01 处理</td>
+<td>中 → 低</td>
+</tr>
+<tr>
+<td>C-18</td>
+<td>全部主张(42 条)</td>
+<td>证据标签的可信度:2026-12-29 之前,一条 ChatGPT 来源的内容曾标为 Verified(E3)</td>
+<td>R5 学术诚信(流程)</td>
+<td>标签比事实走得更快:下游文档、种子数据、分类表都会继承一个过高的标签</td>
+<td>回源核验轮 1(52 条证据链 51 条逐字比对通过);加载器的引文语言一致性规则</td>
+<td>已处置(拆分、降级、更正,见 <code>registry/VERIFY-LOG.md</code>);<strong>仍未闭合</strong>:反向证据检索 0/41;人工复核 0/42;35 条已核实/部分核实主张中 24 条只有单一来源支撑(≥2 个来源者 11 条)</td>
+<td>中 → 中-低(直至人工复核完成)</td>
+</tr>
+<tr>
+<td>C-19</td>
+<td><code>registry/CLM.md</code>(CLM-000107)、SRC-000007</td>
+<td>「垄断对华贸易」</td>
+<td>R1</td>
+<td>「垄断」带贬义色彩</td>
+<td>来源原词</td>
+<td>保持:加引号归属来源(monopoly),不作为本项目的评价</td>
+<td>低 → 低</td>
+</tr>
+</tbody>
+</table>
+<p><strong>登记小结:</strong> 19 项中,处置后残余为「低」的 14 项,「低-中」的 4 项(C-02、C-04、C-05、C-18),「待定」1 项(C-09,等核实结果)。其中 5 项(C-03、C-08、C-14、C-15、C-19)现有做法已足够,只需保持;其余 14 项已在本轮实施或待用户确认后实施(§13)。没有任何一项需要放弃已准入的方向;需要改变的是<strong>措辞、署名方式与发布范围</strong>。</p>
+<h2 id="9-扩展风险类别-extended-risk-classesr1r9">9. 扩展风险类别 / Extended Risk Classes(R1–R9)</h2>
+<p>v0.2 只看三类「敏感面」(历史定性、身份、国家关系)。依用户 2026-12-29 指令「需要对敏感问题、风险问题进行充分评估」,补充为九类。<strong>R1–R3 是政治/社会敏感性;R4–R9 是非政治性风险,但同样能让研究失去可信度或合法性。</strong></p>
+<table>
+<thead>
+<tr>
+<th>类</th>
+<th>定义</th>
+<th>仓库中的实例</th>
+<th>控制机制</th>
+<th>残余</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>R1 历史定性</strong></td>
+<td>对历史事件、人物、政权、战争的定性或道德判断;殖民语境;「发现者/奠基者」叙事</td>
+<td>C-01、C-06、C-07、C-08、C-16、C-17、C-19</td>
+<td>红线 1–3;只述事实;引号归属来源;准入规则 §3.2</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>R2 身份(民族/宗教/在世人物)</strong></td>
+<td>族裔与宗教内容的描写;在世人物的姓名与信息</td>
+<td>C-04、C-05、C-10</td>
+<td>红线 4、6;学术通称;角色代称;无联系方式</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td><strong>R3 领土/主权表述</strong></td>
+<td>涉台、涉藏、涉疆及其他地位性表述;机构称谓</td>
+<td>C-02、C-03</td>
+<td>写法规则(只述现存地点与机构);题名逐字;人工复核</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td><strong>R4 法律与权利</strong></td>
+<td>图像与文本的使用许可;引文长度;数据库再利用的许可</td>
+<td>35 条来源的 <code>license</code> 全部为 unknown;Sirén 档案影像权利「按件而异」(CC0 / 未知);本仓库自身内容尚无对外许可声明</td>
+<td><code>source.license</code>、三个 permission 枚举(默认 unknown)、<code>rights</code> 字段</td>
+<td><strong>中</strong>——许可未查明前,站点只能本地阅读,不得对外发布任何来源图像或长引文</td>
+</tr>
+<tr>
+<td><strong>R5 学术诚信(AI 与未核实引用)</strong></td>
+<td>机器生成内容被当作结论;题录错误;标签高于证据</td>
+<td>C-11、C-12、C-18;题名误录一事(「履行」→「履约」)说明检索级著录会出错</td>
+<td>E1–E5 与状态机;回源核验(<code>VERIFY-LOG.md</code>);引文语言一致性规则;<code>publish: False</code></td>
+<td>中-低,直至人工复核完成</td>
+</tr>
+<tr>
+<td><strong>R6 术语与翻译</strong></td>
+<td>「远东」、考查团名(中瑞西北科学考查团 / Sino-Swedish Expedition)、涉台机构名、繁简转换</td>
+<td>C-02、C-14</td>
+<td>首次出现三语并列 + 中性注;术语表(<code>data-infrastructure/taxonomy.md</code>)</td>
+<td>低</td>
+</tr>
+<tr>
+<td><strong>R7 数据安全与可恢复性</strong></td>
+<td>工作树长期不提交;备份只存在于系统临时目录</td>
+<td><code>git status</code> 有 20+ 个已修改/未跟踪文件;最近一次提交为 <code>prepare1</code>;回源核验前的快照存于 <code>%TEMP%\pp_audit\backup_*</code>(可被系统清理)</td>
+<td>用户决定「先不用」版本控制(决策 #16);临时快照</td>
+<td><strong>中</strong>——单点故障:磁盘或临时目录清理即可丢失多日工作。见 §13 第 6 项</td>
+</tr>
+<tr>
+<td><strong>R8 受众差异误读</strong></td>
+<td>同一表述在不同读者群中被读出不同含义</td>
+<td>C-15、C-16;见 §10</td>
+<td>受众对照表;发布前人工通读</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td><strong>R9 机器评估的局限</strong></td>
+<td>本文件与全部自动检查都是 agent 产出</td>
+<td>全部</td>
+<td>人类门(M0.8);本文件为提议稿;校验器只做机械门禁,不判断语义</td>
+<td>中,直至用户签认</td>
+</tr>
+</tbody>
+</table>
+<h2 id="10-受众差异-audience-specific-readings">10. 受众差异 / Audience-specific Readings</h2>
+<p>同一句话对不同读者意味着不同的东西。下表列出最可能被误读的内容与应对,<strong>供发布前通读时逐项对照</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>受众</th>
+<th>最可能误读的内容</th>
+<th>应对</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>中国高校的导师、评审与出版社</td>
+<td>涉台机构称谓(C-02);日本档案用语(C-01);「安特生发现仰韶」叙事(C-16);文物流失与归还叙事(C-06、C-07);少数民族宗教内容(C-05)</td>
+<td>按 §8 写法规则逐句核对;繁体/简体转换只用于叙述,引文保留原字;提交前请一位中文读者通读涉台、涉民族、涉宗教段落</td>
+</tr>
+<tr>
+<td>瑞典的博物馆与大学合作方</td>
+<td>「归还/殖民」议题被刻意回避的观感;在世同事的姓名被公开(C-10);图像使用未经许可(R4);「Far Eastern」称谓(C-14)</td>
+<td>方法论说明保持透明(对话 [11] 原则原文可引);对外叙述以角色代称;使用图像前逐件核对许可;馆名用官方名</td>
+</tr>
+<tr>
+<td>国际遗产学界(去殖民讨论活跃)</td>
+<td>「不预设掠夺」原则可能被读作不愿面对权力不对称</td>
+<td>把对话 [11] 的完整原则(不预设掠夺、<strong>也不否认权力差异</strong>、逐案例考察)一并呈现,不截取前半句</td>
+</tr>
+<tr>
+<td>公众与网络读者</td>
+<td>把 AI 对话页当作研究成果(C-12);把「中国以外最大」读成排名结论(C-15)</td>
+<td>对外构建不含对话页;最高级表述一律归属来源</td>
+</tr>
+<tr>
+<td>数据库与站点的再利用者</td>
+<td>混淆 Verified 与 E5;许可不明不知能否引用(R4)</td>
+<td>站点显著位置写明许可与引用格式;登记页保留状态标签;<code>license</code> 未查明前不开放批量下载</td>
+</tr>
+</tbody>
+</table>
+<h2 id="11-各方向剩余风险-residual-risk-per-direction">11. 各方向剩余风险 / Residual Risk per Direction</h2>
+<p>控制 = §3.2 准入规则 + §2 通用原则 + §8 处置。「涉及条目」指该方向写作时必须对照的内容级风险。</p>
+<table>
+<thead>
+<tr>
+<th>方向</th>
+<th>准入</th>
+<th>固有等级</th>
+<th>涉及条目</th>
+<th>剩余风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>THS-2 Lagrelius 保护与数字遗产</td>
+<td>主方向</td>
+<td>低</td>
+<td>C-06、C-15;协议只述其存在与可见条款</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-4 中国宫</td>
+<td>主方向</td>
+<td>低</td>
+<td>无;Chinoiserie 按建筑与保护史写</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-5 东印度公司与外销瓷</td>
+<td>主方向(前提待核)</td>
+<td>低(待核)</td>
+<td><strong>C-09</strong>、C-19</td>
+<td>低,<strong>前提核实前不得写入论文</strong>(2026-12-29 定向检索后仍待核,见 C-09);若前提被推翻则升为中,转为限定子课题</td>
+</tr>
+<tr>
+<td>THS-6 数字化与 AI 辅助保护</td>
+<td>主方向/方法</td>
+<td>低</td>
+<td>R4(图像与数据条款);C-12</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-9 《中国古生物志》与出版网络</td>
+<td>子课题</td>
+<td>低</td>
+<td>无</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-10 Gripsholm 餐具组</td>
+<td>子课题</td>
+<td>低</td>
+<td>无</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-14 瑞典三馆可持续管理比较</td>
+<td>子课题</td>
+<td>低</td>
+<td>不得扩为两国制度比较(红线 5)</td>
+<td>低</td>
+</tr>
+<tr>
+<td>THS-1 安特生收藏来源研究</td>
+<td>限定子课题</td>
+<td>中</td>
+<td>C-07、C-15、C-16;对话 [11] 原则</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td>THS-3 Röhsska 来源研究</td>
+<td>限定子课题</td>
+<td>中</td>
+<td>同上</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td>THS-8 瑞典火柴工业遗产</td>
+<td>限定子课题</td>
+<td>中</td>
+<td><strong>C-01</strong>、C-17</td>
+<td>低-中(档案题名不可避免地含战时用语)</td>
+</tr>
+<tr>
+<td>THS-11 仰韶对证</td>
+<td>限定子课题</td>
+<td>中</td>
+<td><strong>C-16</strong>;翁文灏只及科学贡献</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td>THS-12 周口店与科学记忆</td>
+<td>限定子课题</td>
+<td>中</td>
+<td>C-06</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td>THS-13 当代中瑞合作的观察</td>
+<td>限定子课题</td>
+<td>中</td>
+<td>C-10;只述公开报道事实</td>
+<td>低-中</td>
+</tr>
+<tr>
+<td>THS-15 宗教艺术遗产</td>
+<td>限定子课题</td>
+<td>中</td>
+<td><strong>C-04</strong>、C-05</td>
+<td>低-中;藏传佛教部分另受 THS-16 约束</td>
+</tr>
+<tr>
+<td>THS-7 跨国协议治理比较</td>
+<td>不纳入</td>
+<td>高</td>
+<td>C-07;仅作登记区事实</td>
+<td>不适用(不进入论文)</td>
+</tr>
+<tr>
+<td>THS-16 赫定收藏线</td>
+<td>不纳入</td>
+<td>中高</td>
+<td>C-02、C-03、C-04;仅作登记区数据</td>
+<td>不适用(不进入论文)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="12-发布门清单-publication-gate">12. 发布门清单 / Publication Gate</h2>
+<p><strong>任何内容离开本机(推送、建站、投稿、发送给合作方)之前,逐项打勾。</strong> 当前状态:<strong>未通过</strong>(见各项)。</p>
+<p><strong>A. 机械检查(可自动)</strong></p>
+<ul>
+<li>[x] <code>python data-infrastructure/database/validate.py</code> 硬门禁全过(2026-12-29:0 硬失败,28 条软提示)</li>
+<li>[x] 52 条证据链中 51 条带逐字引文并经回源比对通过;唯一无引文的是未核实主张的语境链接(<code>registry/VERIFY-LOG.md</code>)</li>
+<li>[x] 敏感性准入表(16 方向)经校验器硬门校验</li>
+<li>[x] 敏感性术语扫描按七类报告位置(A 战时用语 4 行 / B 领土表述 9 / C 归还 14 / D 鸦片 2 / E 民族宗教 16 / F 邮箱 1)</li>
+<li>[x] 站点构建有发布门:<code>site/build.py --publish</code> 不生成并清除 <code>publish: False</code> 的 4 个页面(对话存档、对话原文、学习计划、工作手册),导航与首页零引用</li>
+<li>[ ] 来源许可:<code>source.license</code> 35/35 为 unknown —— <strong>未通过</strong>;对外发布任何来源图像或长引文前必须逐件查明</li>
+<li>[ ] 本仓库自身内容的对外许可与引用格式声明 —— <strong>缺失</strong></li>
+</ul>
+<p><strong>B. 人工检查(须用户本人或其指定的人)</strong></p>
+<ul>
+<li>[ ] §8 的 4 项「低-中」残余条目(C-02、C-04、C-05、C-18)逐句过目 —— <strong>未做</strong></li>
+<li>[ ] 敏感性术语扫描的全部位置逐条确认语境(尤其 B 类 9 行、E 类 16 行)—— <strong>未做</strong></li>
+<li>[ ] 在世人物清单(PER-000007–010、017–021)确认可公开的姓名范围 —— <strong>未做</strong></li>
+<li>[ ] <code>registry/VERIFY-LOG.md</code> 12 项处置签认 —— <strong>未做</strong></li>
+<li>[ ] C-09 鸦片贸易前提的核实结论 —— <strong>部分产出</strong>:2026-12-29 定向检索已落库(SRC-000036;见 C-09 与 CLM-000109),完整核实(Kjellberg、拍卖目录、商馆档案、中文文献)转入下轮</li>
+<li>[ ] 反向证据检索(41 条主张 <code>contradiction_notes</code> 为空)—— <strong>未做</strong></li>
+<li>[ ] 对外构建产物通读一遍(中文读者 + 英文读者各一)—— <strong>未做</strong></li>
+</ul>
+<blockquote>
+<p>A 段未通过的两项与 B 段全部,是当前距离「可对外发布」的全部距离。在此之前,站点与仓库都只在本机使用。</p>
+</blockquote>
+<h2 id="13-待用户决定-decisions-for-the-user">13. 待用户决定 / Decisions for the User</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>事项</th>
+<th>agent 建议</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>敏感性准入规则</strong>(§3.2:低→可作主方向;中→限定子课题;中高/高→不纳入;保护性前提必须核实)</td>
+<td>采纳为正式规则,替换 v0.2 的「提案」地位</td>
+<td>等待用户审阅本文件后确认(决策 #19 仍开放)</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>对外发布范围</strong>:对话存档、对话原文、学习计划、工作手册四页不对外发布(<code>site/build.py</code> 已默认如此)</td>
+<td>确认;如需对外公布对话原文,应另加「机器生成、未核实」显著标识</td>
+<td>已实施为默认值,待追认</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>docs/STUDY-PLAN.md</code> 中的协调员邮箱</td>
+<td>从文件中删除,改为指向官方项目页</td>
+<td>未改(该文件属用户个人计划),待指示</td>
+</tr>
+<tr>
+<td>4</td>
+<td>涉台机构写法(C-02)</td>
+<td>采用「现藏于台北的中央研究院(Academia Sinica)」</td>
+<td>待确认后统一改写四处</td>
+</tr>
+<tr>
+<td>5</td>
+<td>QST-000007「三方遗产叙事」提法(C-05)</td>
+<td>改写为收藏与数字化问题</td>
+<td>待确认</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>数据安全</strong>:工作树多日未提交,备份仅在系统临时目录</td>
+<td>至少做一次本地提交(不推送),或指定一个非临时目录存放快照;用户已答「先不用」(决策 #16),此处仅登记风险,不采取行动</td>
+<td>风险开放</td>
+</tr>
+<tr>
+<td>7</td>
+<td>来源许可查明(R4)</td>
+<td>授权一次逐件核对(SMVK 各库为 CC0/CC BY 混合;UU、IUGS、JACAR 各有条款)</td>
+<td>待安排</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>鸦片贸易前提(CLM-000109 / C-09)的知悉与后续</strong></td>
+<td>2026-12-29 定向检索已落库(SRC-000036):(a)「以茶丝瓷为主」有 E3 依据但「为主」强度不足;(b)「不涉鸦片」仍待核——档案索引唯一鸦片记载处于荷兰公司语境,「无记载」≠「未涉」。前提在 (b) 核实前不得写入论文;完整核实(Kjellberg、Warwick 拍卖目录、商馆档案、中文学术文献)转入下轮</td>
+<td>部分完成,待继续</td>
+</tr>
+</tbody>
+</table>
+<h2 id="14-方法与局限-method-and-limitations">14. 方法与局限 / Method and Limitations</h2>
+<ul>
+<li><strong>怎么得出:</strong> ① 复核 v0.2 矩阵与 16 方向筛查表;② 用校验器对 <code>docs/*.md</code> 与 <code>sources-archives/registry/*.md</code> 做七类术语扫描(本文件自身除外),逐条读语境;③ 检查站点构建脚本的输入清单;④ 对照数据库统计(主张状态、来源数、人工复核数、许可字段);⑤ 依回源核验轮 1 的发现补 R5。</li>
+<li><strong>不是什么:</strong> 不是法律意见(许可、个人数据部分只指出问题与方向,须由具备资质者判断);不是政治判断;不是对任何读者群反应的预测,只是<strong>可能误读点</strong>的清单。</li>
+<li><strong>局限:</strong> 术语扫描是启发式的,报位置不报严重度,必有漏报(改换措辞即不命中)与误报(题名、否定句);「等级」是 agent 的估计,未经用户校准;本文件未经人工复核(R9)。</li>
+<li><strong>维护:</strong> 每次新增方向、新增来源、新增在世人物或改动站点输入清单后,重跑 <code>validate.py</code> 并在 §8 追加一行;每条决定写入 <code>.harness/decisions.md</code>。</li>
+</ul>
+</article>
+<div class="pager"><a href="swedish-sources.html">← <span class="i18n-zh">瑞典语资料回源手册</span><span class="i18n-en">Swedish Sources &amp; Translations</span></a><a href="literature-review.html"><span class="i18n-zh">文献综述(中英对读)</span><span class="i18n-en">Literature Review</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

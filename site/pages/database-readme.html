@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="数据库与图谱说明" data-title-en="Database &amp; Graph">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据库与图谱说明 / Database &amp; Graph · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html" class="active"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">data-infrastructure/database/README.md</span><div class="doc-title"><span class="i18n-zh">数据库与图谱说明</span><span class="i18n-en">Database &amp; Graph</span></div><div class="doc-sum"><span class="i18n-zh">架构、检索用法、更新契约、A–F 路线</span><span class="i18n-en">Architecture, query usage, update contract, A–F roadmap</span></div></div>
+<article class="doc">
+<h1 id="past-pieces-数据库与知识图谱实现层">Past &amp; Pieces · 数据库与知识图谱(实现层)</h1>
+<blockquote>
+<p><strong>版本:</strong> v0.3 · 2026-12-29(v0.2 · 2026-12-28;v0.1 · 2026-12-27)· <strong>依赖:</strong> Python 3.12(<code>hy_py312</code>,仅标准库 sqlite3 + PyYAML)
+<strong>原则(M2.12/M0.5):</strong> 登记区 Markdown(<code>sources-archives/registry/</code>)与 <code>seed.yaml</code> 是<strong>单一事实源</strong>;
+<code>heritage.db</code> 与 <code>graph/</code> 是<strong>可重建的派生层</strong>——更新事实源后重跑 <code>load.py</code>,永不手改库文件。</p>
+</blockquote>
+<h2 id="文件">文件</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>schema.sql</code></td>
+<td>SQLite DDL(DB01–DB05 全表 + 多语言名称 + 类目挂接 + FTS 全文索引 + 视图 + <code>schema_meta</code> 模式版本表);头部含迁移记录 0.1–0.3</td>
+</tr>
+<tr>
+<td><code>seed.yaml</code></td>
+<td>机器种子:收藏 ×6、对象 ×5、事件 ×10(含参与关系)、关系 ×16(含 2 条 alias_of)、类目挂接;另含 <code>claim_meta</code>(主张范围分类)与 <code>registry_meta</code>(核查记录)</td>
+</tr>
+<tr>
+<td><code>load.py</code></td>
+<td>重建库:registry Markdown + seed.yaml → heritage.db(幂等,删除重建)。v0.2:登记区的字段、证据链引文、机构/人物/地点各列与类目全部读入</td>
+</tr>
+<tr>
+<td><code>validate.py</code></td>
+<td><strong>硬门</strong>:对账 <code>../schema/02-data-dictionary.md</code>——必填、枚举、外键、已核实主张的证据链、登记区↔库覆盖、研究方向敏感性准入;不过即非零退出。软警告 = 尚未做到的事的清单</td>
+</tr>
+<tr>
+<td><code>query.py</code></td>
+<td>检索 CLI(见下)</td>
+</tr>
+<tr>
+<td><code>export_graph.py</code></td>
+<td>知识图谱导出:<code>../graph/{nodes,edges}.json</code> + <code>graph.mmd</code>(Mermaid)</td>
+</tr>
+<tr>
+<td><code>heritage.db</code></td>
+<td>生成的库(派生,可随时重建)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="架构">架构</h2>
+<pre><code>registry/*.md (人类界面,SSOT)  ─┐
+seed.yaml      (机器种子,SSOT)  ─┼─▶ load.py ─▶ heritage.db (SQLite)
+                                 │                 │
+                                 │                 ├─▶ query.py  (检索)
+                                 │                 └─▶ export_graph.py ─▶ graph/ (知识图谱)
+                                 └─ 类目树: data-infrastructure/taxonomy.md
+</code></pre>
+<ul>
+<li><strong>类目挂接:</strong> 每个实体经 <code>classification</code> 表挂到类目树(五层:BLK / CS / CLS / REL / PRG·PERIOD·DIM·THS),检索按类目组织(见 <code>../taxonomy.md</code>)。</li>
+<li><strong>知识图谱:</strong> 边由三部分组成——<code>relation</code>(非事件关系,如 located_at/member_of/part_of)、<code>event_participant</code>(事件参与,如 agent/subject/recipient/place)、<code>claim_support</code>(主张→来源的证据链,如 supports/contradicts)。CIDOC-CRM 风格的「事件中心」建模(对话 [13] DB04 设计)。</li>
+<li><strong>证据链:</strong> 每条主张经 <code>claim_support</code> 指向来源(quote/span/direction)——「检索即溯源」。</li>
+</ul>
+<h2 id="检索用法querypy">检索用法(query.py)</h2>
+<pre><code class="language-bash">cd data-infrastructure/database
+python query.py stats                          # 库概况 + 主张状态分布
+python query.py entity COL-000001              # 实体详情:类目 + 关系 + 事件 + 证据
+python query.py claims --status Verified       # 已核实主张(状态: Verified/Partially_Verified/Unverified/Extracted/Disputed)
+python query.py claims --level E3              # 按证据等级 E1–E5
+python query.py sources --q 乌普萨拉           # 按关键词筛来源
+python query.py search 火柴                    # 全文检索(主张/来源/实体;FTS + LIKE 兜底,中英文均可)
+python query.py class CS02                     # 类目下的全部实体(如 CS02 / BLK-07 / RLG-DAO-01)
+python query.py qst                            # 研究问题清单
+python validate.py                            # 硬门(入库/改登记区后必跑);--json 供脚本调用
+</code></pre>
+<h2 id="更新契约随时更新的操作">更新契约(随时更新的操作)</h2>
+<ol>
+<li><strong>新增/修改事实</strong> → 改 <code>sources-archives/registry/*.md</code>(人类界面)或 <code>seed.yaml</code>(机器种子),按 <code>../schema/03-entry-templates.md</code> 的字段规范;台账 <code>.harness/ledger.md</code> 追加一行。</li>
+<li><strong>重建</strong> → <code>python load.py</code>(整库重建,幂等)+ <code>python export_graph.py</code>(重建图谱)。<strong>库与图谱不手改。</strong></li>
+<li><strong>新增类目节点</strong> → 先改 <code>../taxonomy.md</code> + <code>.harness/decisions.md</code> 提案,批准后再让记录挂新代码。</li>
+<li><strong>校验(硬门)</strong> → <code>python validate.py</code>:不过(非零退出)则回到第 1 步修事实源,<strong>不得发布</strong>;通过后逐条看软警告(无引文的证据链、未做反向检索、缺权威 ID 等),能补的当场补。<code>load.py</code> 自身的 <code>[warn]</code> 只是提示,不替代本步。</li>
+<li><strong>站点</strong> → 回仓库根运行 <code>python site/build.py</code>,使阅读台与库同步。</li>
+</ol>
+<h2 id="当前规模2026-12-28v02">当前规模(2026-12-28,v0.2)</h2>
+<p>158 实体 · 33 来源 · 41 主张(32 Verified / 3 Partially Verified / 4 Extracted / 2 Unverified)· 48 条证据链(19 条带原文引述)· 23 人物(14 有 Wikidata QID)· 25 机构 · 8 地点 · 6 收藏 · 5 对象 · 10 事件 · 25 参与关系 · 16 关系 · 150 类目挂接 · 7 研究问题;图谱 158 节点 / 89 边。<code>validate.py</code>:硬门通过;软警告见其输出(当前 21 条)。</p>
+<blockquote>
+<p>v0.1(2026-12-27 首建)时的问题——已核实主张无证据链 23/33、来源访问日期与证据等级在库中为空、机构类型与主张范围全空——由 v0.2 修复;过程记录见 <code>.harness/ledger.md</code>(2026-12-28)。</p>
+</blockquote>
+<h2 id="规划后续阶段对话-13-路线">规划(后续阶段,对话 [13] 路线)</h2>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>内容</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 数据标准</td>
+<td>字段字典 + 类目树(§4 表定义 + taxonomy.md)</td>
+<td>✅ v0.1</td>
+</tr>
+<tr>
+<td>B 机构调查</td>
+<td>机构目录(INS 25 家,官网登记)</td>
+<td>✅ 第一批</td>
+</tr>
+<tr>
+<td>C 资料收集</td>
+<td>三案例深度收集(逐条按模板入库)</td>
+<td>🔜 进行中(种子已建)</td>
+</tr>
+<tr>
+<td>D 清理核实</td>
+<td>消歧、去重、证据核查(loader 的 warn 即覆盖率检查)</td>
+<td>🔜</td>
+</tr>
+<tr>
+<td>E 数据库 MVP</td>
+<td><strong>SQLite 已先行</strong>;迁 PostgreSQL 时以 schema.sql 为源 DDL(结构逐表可平移);对接 Carlotta/馆方 API 导入</td>
+<td>⏳ 后期</td>
+</tr>
+<tr>
+<td>F 扩展</td>
+<td>全文检索 ✅(FTS);知识图谱 ✅(JSON/Mermaid 导出);后续:Neo4j/RDF 导出、Web 检索界面、时间线/地图可视化</td>
+<td>⏳ 后期</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>迁移注:</strong> SQLite → PostgreSQL 时,DDL 差异仅在建表语法与类型;<code>load.py</code> 的 INSERT 逻辑不变,可加 <code>--engine postgres</code> 参数复用。知识图谱到 Neo4j/RDF 时,以 <code>graph/edges.json</code> 为交换格式(节点/边已类型化)。</p>
+<p><strong>弃用 ID(v0.3):</strong> 同一实体出现重复 ID 时,在 <code>seed.yaml</code> 登记 <code>alias_of</code> 关系即完成弃用——旧 ID 保持可解析、描述标注「已弃用 · 重定向 → 规范 ID」、类目转给规范 ID;<code>validate.py</code> H8 禁止旧 ID 再被使用。现有弃用 ID:INS-000008(→ INS-000016)、INS-000009(→ PLC-000005)。永不删除旧 ID。</p>
+<p><strong>模式版本:</strong> 库内 <code>schema_meta</code> 表记录 0.1 / 0.2 / 0.3;<code>claim</code>、<code>claim_support</code>、<code>source</code> 每行带 <code>schema_version</code>。模式变更须同步三处:数据字典版本、<code>schema.sql</code> 头部、<code>load.py</code> 的 <code>SCHEMA_HISTORY</code>。</p>
+</blockquote>
+</article>
+<div class="pager"><a href="entry-templates.html">← <span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a><a href="schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema README</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

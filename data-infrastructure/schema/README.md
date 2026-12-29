@@ -40,3 +40,11 @@
 - 每次变更递增版本号;模式变更 = 迁移(声明版本、重验受影响切片、记录每条断言提取时所用的模式版本)。
 - 弃用以重定向代替删除,旧 ID 保持可解析。
 - 变更提案先入 `.harness/decisions.md` 讨论,人类批准后生效。
+
+### 迁移日志
+
+| 版本 | 日期 | 变更(只增不删) | 批准 | 重验 |
+|---|---|---|---|---|
+| 0.1 | 2026-12-27 | 首建(ER、数据字典、登记模板) | — | — |
+| 0.2 | 2026-12-28 | §1/§6 `access_status` 增加 `unknown` | agent(检索级来源需要) | `validate.py` 通过 |
+| 0.3 | 2026-12-29 | §1 增 `schema_version` 行与权利三枚举默认值说明;§5 `independence` 三态、`claim`/`claim_support` 记 `schema_version`;§6 `event_type += designation`、增 `institution_type` 词表行(含 `company`);§7.7 弃用 ID 机制;库增 `schema_meta` 与来源权利字段;宗教类目码 `REL-*` → `RLG-*` | 用户(`decisions.md` #17) | `validate.py` 通过(0 硬失败);弃用 ID 的类目已转给规范 ID |

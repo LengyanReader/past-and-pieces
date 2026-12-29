@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="Schema 说明" data-title-en="Schema README">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schema 说明 / Schema README · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html" class="active"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">data-infrastructure/schema/README.md</span><div class="doc-title"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema README</span></div><div class="doc-sum"><span class="i18n-zh">D08.1 数据模式与数据字典总览</span><span class="i18n-en">D08.1 schema and data-dictionary overview</span></div></div>
+<article class="doc">
+<h1 id="d081-research-data-schema-data-dictionary-数据模式与数据字典">D08.1 · Research Data Schema &amp; Data Dictionary · 数据模式与数据字典</h1>
+<blockquote>
+<p><strong>版本:</strong> v0.1(草案,2026-12-27)· <strong>依据:</strong> 对话 <a href="D08 五库、ID 体系、字段种子、证据链、核实状态、三项重要设计">13</a>· 实施纪律见 <code>AGENTS.md</code> §Project context 与 <code>.harness/gates.md</code>。
+本目录是 D08.1 的第一轮产出:ER 结构、字段字典、词表、登记模板。PostgreSQL DDL 留待<strong>阶段 E</strong>(数据库 MVP)按本字典生成——先定标准,后建库(对话 [13] 十二)。</p>
+</blockquote>
+<h2 id="文件">文件</h2>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01-er-model.md</code></td>
+<td>ER 模型:10 类实体 + 统一 ID 体系 + 关系方向 + 证据链模型 + 数据流</td>
+</tr>
+<tr>
+<td><code>02-data-dictionary.md</code></td>
+<td>数据字典:每表字段、类型、约束、词表(状态/类型/角色/证据等级)</td>
+</tr>
+<tr>
+<td><code>03-entry-templates.md</code></td>
+<td>采集登记模板(YAML):每类实体的最小登记字段,配合采集流程使用</td>
+</tr>
+</tbody>
+</table>
+<h2 id="设计原则来自对话-13不可违反">设计原则(来自对话 [13],不可违反)</h2>
+<ol>
+<li><strong>统一 ID</strong>:实体 ID 前缀 SRC-/OBJ-/COL-/PER-/INS-/PLC-/EVT-/QST-/CLM-/PRJ- + 6 位序号;ID 永不变,名称可变。</li>
+<li><strong>多语言名称</strong>:每个实体支持多个名称及来源;不只有单一 name 字段(NAM 表);保留原文,不只存译文。</li>
+<li><strong>证据链</strong>:每条结论可追溯到 具体来源 → 来源中的具体位置(引文/页码/URL 片段)→ 该位置实际支持什么 → 独立来源与相反证据 → 结论程度。</li>
+<li><strong>事实与解释分离</strong>:Historical Fact / Scholarly Interpretation / Heritage Assessment / Legal Claim / Normative Recommendation 分列字段,不混存。</li>
+<li><strong>时间不确定性</strong>:earliest_possible_date / latest_possible_date / date_precision / date_expression_original / date_source_id;模糊日期不得伪装成精确日期。</li>
+<li><strong>集合证据 ≠ 单件证据</strong>:「一批标本」的证据不得自动分配到集合中每个对象;集合级与单件级证据分列。</li>
+<li><strong>核实状态机</strong>:Discovered → Extracted → Verified / Partially Verified / Disputed / Unverified / Rejected;外加证据数量、来源独立性、反向证据、核查人、核查日期。</li>
+<li><strong>权利与数字保存</strong>:版权持有人、使用许可、下载/展示/AI 训练权限、原始文件保存位置、文件校验值、最后核查时间。</li>
+<li><strong>本体即契约(M4.11)</strong>:抽取前先声明实体类型、关系方向、允许值;无法按 schema 表达的内容记为缺陷,不悄悄保留。</li>
+<li><strong>权威标识优先(M4.12)</strong>:地点/人名优先复用 Getty TGN、GeoNames、VIAF/ORCID 等权威 ID;本地 ID 为最后手段并留痕。</li>
+</ol>
+<h2 id="与五库的对应">与五库的对应</h2>
+<table>
+<thead>
+<tr>
+<th>逻辑库</th>
+<th>实体表</th>
+<th>本目录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DB01</td>
+<td>SRC 来源资料</td>
+<td>02-data-dictionary.md §1</td>
+</tr>
+<tr>
+<td>DB02</td>
+<td>OBJ 遗产对象 · COL 收藏</td>
+<td>同上 §2</td>
+</tr>
+<tr>
+<td>DB03</td>
+<td>PER 人物 · INS 机构 · PLC 地点 · NAM 名称</td>
+<td>同上 §3</td>
+</tr>
+<tr>
+<td>DB04</td>
+<td>EVT 事件 · EVT_PARTICIPANT 参与 · REL 关系</td>
+<td>同上 §4</td>
+</tr>
+<tr>
+<td>DB05</td>
+<td>QST 研究问题 · CLM 事实主张 · CLM_SUPPORT 证据支撑</td>
+<td>同上 §5</td>
+</tr>
+<tr>
+<td>知识图谱</td>
+<td>由 EVT_PARTICIPANT / REL / CLM_SUPPORT 导出的边</td>
+<td>01-er-model.md §知识图谱</td>
+</tr>
+</tbody>
+</table>
+<h2 id="版本与演化m411-schema-evolution">版本与演化(M4.11 / schema-evolution)</h2>
+<ul>
+<li>每次变更递增版本号;模式变更 = 迁移(声明版本、重验受影响切片、记录每条断言提取时所用的模式版本)。</li>
+<li>弃用以重定向代替删除,旧 ID 保持可解析。</li>
+<li>变更提案先入 <code>.harness/decisions.md</code> 讨论,人类批准后生效。</li>
+</ul>
+<h3 id="迁移日志">迁移日志</h3>
+<table>
+<thead>
+<tr>
+<th>版本</th>
+<th>日期</th>
+<th>变更(只增不删)</th>
+<th>批准</th>
+<th>重验</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1</td>
+<td>2026-12-27</td>
+<td>首建(ER、数据字典、登记模板)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>0.2</td>
+<td>2026-12-28</td>
+<td>§1/§6 <code>access_status</code> 增加 <code>unknown</code></td>
+<td>agent(检索级来源需要)</td>
+<td><code>validate.py</code> 通过</td>
+</tr>
+<tr>
+<td>0.3</td>
+<td>2026-12-29</td>
+<td>§1 增 <code>schema_version</code> 行与权利三枚举默认值说明;§5 <code>independence</code> 三态、<code>claim</code>/<code>claim_support</code> 记 <code>schema_version</code>;§6 <code>event_type += designation</code>、增 <code>institution_type</code> 词表行(含 <code>company</code>);§7.7 弃用 ID 机制;库增 <code>schema_meta</code> 与来源权利字段;宗教类目码 <code>REL-*</code> → <code>RLG-*</code></td>
+<td>用户(<code>decisions.md</code> #17)</td>
+<td><code>validate.py</code> 通过(0 硬失败);弃用 ID 的类目已转给规范 ID</td>
+</tr>
+</tbody>
+</table>
+</article>
+<div class="pager"><a href="database-readme.html">← <span class="i18n-zh">数据库与图谱说明</span><span class="i18n-en">Database &amp; Graph</span></a><a href="chat-archive.html"><span class="i18n-zh">对话存档 · ChatGPT 分享页</span><span class="i18n-en">Chat Archive</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

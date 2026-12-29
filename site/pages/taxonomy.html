@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="类目体系" data-title-en="Taxonomy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>类目体系 / Taxonomy · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html" class="active"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">data-infrastructure/taxonomy.md</span><div class="doc-title"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></div><div class="doc-sum"><span class="i18n-zh">五层类目树、编码约定、更新规则</span><span class="i18n-en">Five-level category tree, coding rules, update contract</span></div></div>
+<article class="doc">
+<h1 id="中瑞文化遗产-整体类目体系-master-taxonomy">中瑞文化遗产 · 整体类目体系 / Master Taxonomy</h1>
+<blockquote>
+<p><strong>版本:</strong> v1.0 · 2026-12-27 · <strong>依据:</strong> 对话 <a href="A–H 清单框架">3</a>、<a href="八板块">5</a>、<a href="P01–P06">9</a>、<a href="五分期、八维度">11</a>、<a href="CS01–CS08、五库">13</a>;宗教维度为本轮检索新增。
+<strong>作用:</strong> 任何一条记录(来源/对象/人物/机构/事件/主张)在登记时都要挂到本类目的至少一个节点;数据库与知识图谱的检索入口按本类目组织。<strong>更新规则见 §6。</strong></p>
+</blockquote>
+<h2 id="1-五层类目树">1. 五层类目树</h2>
+<pre><code>L0 实体维度(记录本身是什么):SRC / OBJ / COL / PER / INS / PLC / EVT / QST / CLM / PRJ (+NAM)
+│
+L1 主题板块(研究什么,对话 [5]):BLK-01 ~ BLK-08
+│
+L2 专题目录(资料组织,对话 [13]):CS01 ~ CS08(+ CS00 综合)
+│
+L3 清单框架(对象清单,对话 [3]):CLS-A ~ CLS-H
+│
+L4 细目(可继续生长的叶子):如 CLS-A 下的 A01~A05;B08 下的宗教维度 RLG-BUD(佛教)/ RLG-DAO(道教)/ RLG-OTH
+</code></pre>
+<h3 id="l1-八大板块-blk对话-5">L1 · 八大板块 BLK(对话 [5])</h3>
+<table>
+<thead>
+<tr>
+<th>代码</th>
+<th>板块</th>
+<th>优先级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BLK-01</td>
+<td>瑞典收藏的中国文物</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>BLK-02</td>
+<td>中国境内的瑞典相关遗产</td>
+<td>高</td>
+</tr>
+<tr>
+<td>BLK-03</td>
+<td>中瑞考古与科学合作</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>BLK-04</td>
+<td>中国外销商品与瑞典贸易</td>
+<td>高</td>
+</tr>
+<tr>
+<td>BLK-05</td>
+<td>中国文化对瑞典建筑、设计的影响</td>
+<td>高</td>
+</tr>
+<tr>
+<td>BLK-06</td>
+<td>中瑞博物馆收藏史及来源研究</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>BLK-07</td>
+<td>中瑞自然科学标本与科学遗产</td>
+<td>极高</td>
+</tr>
+<tr>
+<td>BLK-08</td>
+<td>当代博物馆合作、数字化与保护</td>
+<td>极高</td>
+</tr>
+</tbody>
+</table>
+<h3 id="l2-专题目录-cs对话-13">L2 · 专题目录 CS(对话 [13])</h3>
+<table>
+<thead>
+<tr>
+<th>代码</th>
+<th>专题</th>
+<th>主要板块</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CS01</td>
+<td>中国文物在瑞典的收藏</td>
+<td>BLK-01/06</td>
+</tr>
+<tr>
+<td>CS02</td>
+<td>中国自然科学标本在瑞典</td>
+<td>BLK-03/07</td>
+</tr>
+<tr>
+<td>CS03</td>
+<td>中瑞考古合作</td>
+<td>BLK-03</td>
+</tr>
+<tr>
+<td>CS04</td>
+<td>中瑞科学与技术交流</td>
+<td>BLK-03/02</td>
+</tr>
+<tr>
+<td>CS05</td>
+<td>中瑞贸易与物质文化</td>
+<td>BLK-04</td>
+</tr>
+<tr>
+<td>CS06</td>
+<td>中国文化在瑞典的历史呈现</td>
+<td>BLK-05</td>
+</tr>
+<tr>
+<td>CS07</td>
+<td>瑞典相关物品在中国</td>
+<td>BLK-02</td>
+</tr>
+<tr>
+<td>CS08</td>
+<td>中瑞博物馆与遗产合作</td>
+<td>BLK-08</td>
+</tr>
+<tr>
+<td>CS00</td>
+<td>综合/跨专题(总纲、方法)</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>优先专题资料集(对话 [13]):</strong> CS02-A Lagrelius(第一优先)· CS01-A 安特生(第一优先)· CS05-A 东印度公司(第二优先)· CS01-B Röhsska(第二优先)· CS06-A 卓宁霍姆中国宫(第二优先)· CS01-C Sirén 档案(已由待核实转入可操作)· CS02-B 西北考查团(验证轮新增)。</p>
+<h3 id="l3-清单框架-cls对话-3">L3 · 清单框架 CLS(对话 [3])</h3>
+<table>
+<thead>
+<tr>
+<th>代码</th>
+<th>类</th>
+<th>内容</th>
+<th>板块</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLS-A</td>
+<td>中国文物及自然科学标本在瑞典的收藏</td>
+<td>A01 远东文物博物馆 · A02 Röhsska · A03 Lagrelius · A04 Hedin 民族志 · A05 Sirén 档案</td>
+<td>01/03/06/07</td>
+</tr>
+<tr>
+<td>CLS-B</td>
+<td>中国制造、在瑞典使用或收藏的历史物品</td>
+<td>B01 中国宫瓷器 · B02 漆器 · B03 丝绸壁纸 · B04 Gripsholm 餐具组 · B05 外销画 · B06 家具屏风 · B07 茶具 · <strong>B08 宗教及装饰艺术</strong></td>
+<td>01/04/05</td>
+</tr>
+<tr>
+<td>CLS-C</td>
+<td>中国境内与瑞典考古学家/科学家有关的遗址文物</td>
+<td>C01 仰韶 · C02 周口店 · C03 西北 · C04 马家窑 · C05 北方化石产地 · C06 地质调查</td>
+<td>02/03</td>
+</tr>
+<tr>
+<td>CLS-D</td>
+<td>瑞典境内与中国贸易有关的物质文化遗产</td>
+<td>东印度公司档案、哥德堡遗存</td>
+<td>04/06</td>
+</tr>
+<tr>
+<td>CLS-E</td>
+<td>瑞典制造、进入中国的物质文化遗产</td>
+<td>E01 瑞典火柴工业(已验证锚点)· 钢铁/仪器/工业设备(待补)</td>
+<td>02/04</td>
+</tr>
+<tr>
+<td>CLS-F</td>
+<td>中瑞博物馆与遗产机构合作</td>
+<td>数字化、保护、联合培养</td>
+<td>08</td>
+</tr>
+<tr>
+<td>CLS-G</td>
+<td>建筑、园林和室内装饰</td>
+<td>中国宫、中国风 Chinoiserie</td>
+<td>01/05</td>
+</tr>
+<tr>
+<td>CLS-H</td>
+<td>非传统但值得纳入的遗产</td>
+<td>知识遗产(古生物志)、科学遗产、数字遗产</td>
+<td>02/07</td>
+</tr>
+</tbody>
+</table>
+<h3 id="l4-宗教维度2026-12-27-新增挂于-b08-下">L4 · 宗教维度(2026-12-27 新增,挂于 B08 下)</h3>
+<table>
+<thead>
+<tr>
+<th>代码</th>
+<th>支线</th>
+<th>已核实材料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RLG-BUD-01</td>
+<td>佛教雕塑收藏(Sirén 线)</td>
+<td>CLM-000029(隋佛像 E3;北魏/隋/唐系列)</td>
+</tr>
+<tr>
+<td>RLG-BUD-02</td>
+<td>藏传佛教(赫定线)</td>
+<td>CLM-000032(E3:藏文/蒙文书籍写本、Golden Temple);文殊像、唐卡等具体物件仅为 CLM-000110(未核实,E5),不得作为已核实材料引用</td>
+</tr>
+<tr>
+<td>RLG-DAO-01</td>
+<td>道教仪式图像(瑶族线)</td>
+<td>CLM-000030(E3:VKM 仪式画)</td>
+</tr>
+<tr>
+<td>RLG-DAO-02</td>
+<td>道教文物多馆线索</td>
+<td>CLM-000031(Extracted,逐件核实中)</td>
+</tr>
+<tr>
+<td>RLG-OTH</td>
+<td>儒教/民间信仰(如 KB Kines10 画像册)</td>
+<td>CLM-000031(检索级)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="交叉维度每类记录都可挂">交叉维度(每类记录都可挂)</h3>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>取值</th>
+<th>来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>研究板块 PRG</td>
+<td>P01–P06</td>
+<td>对话 [7]/[9]</td>
+</tr>
+<tr>
+<td>历史分期 PERIOD</td>
+<td>17–18 世纪 · 19 世纪 · 20 世纪初至中期 · 20 世纪后期 · 21 世纪</td>
+<td>对话 [11]</td>
+</tr>
+<tr>
+<td>研究维度 DIM</td>
+<td>物质对象 · 人物与知识 · 技术与生产 · 制度与权力 · 环境与景观 · 收藏与保存 · 数字化与知识 · 社会与未来</td>
+<td>对话 [11]</td>
+</tr>
+<tr>
+<td>论文方向 THS</td>
+<td>THS-1~6(对话方向)+ THS-7~15(候选 A–I)+ THS-16(赫定线);每个方向带敏感性定级与准入</td>
+<td><code>sources-archives/registry/CLM.md</code>「敏感性筛查」表(2026-12-28)</td>
+</tr>
+<tr>
+<td>证据等级/状态</td>
+<td>E1–E5 / 状态机</td>
+<td>对话 [9]/[13]</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-类目-实体映射知识图谱的骨架">2. 类目 ↔ 实体映射(知识图谱的骨架)</h2>
+<table>
+<thead>
+<tr>
+<th>实体</th>
+<th>主挂类目</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRC 来源</td>
+<td>CS + BLK(可多)</td>
+<td>来源服务于哪个专题</td>
+</tr>
+<tr>
+<td>OBJ/COL 对象/收藏</td>
+<td>CLS + CS + BLK + REL(如适用)</td>
+<td>一件器物可挂多类目</td>
+</tr>
+<tr>
+<td>PER/INS/PLC</td>
+<td>CS(参与专题)</td>
+<td>人物跨专题是常态</td>
+</tr>
+<tr>
+<td>EVT 事件</td>
+<td>CS + BLK + PERIOD</td>
+<td>事件的时间分期必挂</td>
+</tr>
+<tr>
+<td>CLM 主张</td>
+<td>CS + BLK + DIM</td>
+<td>主张→证据链</td>
+</tr>
+<tr>
+<td>QST 问题 / PRJ 项目</td>
+<td>CS + THS(如属论文方向)</td>
+<td>问题与方向挂钩</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-与五库的对应不变">3. 与五库的对应(不变)</h2>
+<p>类目是<strong>检索入口与组织维度</strong>,不是新表——它挂在既有五库实体的 <code>classifications</code> 上(见 <code>database/schema.sql</code> 的 class 表)。DB01–DB05 的结构定义不变(见 <code>schema/02-data-dictionary.md</code>)。</p>
+<h2 id="4-完备性清单现状-目标">4. 完备性清单(现状 × 目标)</h2>
+<table>
+<thead>
+<tr>
+<th>类目</th>
+<th>现有登记</th>
+<th>缺口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BLK-01/03/04/05/06/07/08</td>
+<td>有核实条目</td>
+<td>逐件深度(阶段 C)</td>
+</tr>
+<tr>
+<td>BLK-02(E 类)</td>
+<td>1 个锚点(瑞典火柴)</td>
+<td>钢铁/仪器/工业设备</td>
+</tr>
+<tr>
+<td>CLS-B 细目 B02/03/05/06/07</td>
+<td>仅登记</td>
+<td>对象级条目待建</td>
+</tr>
+<tr>
+<td>RLG-DAO-02</td>
+<td>Extracted</td>
+<td>逐件核实</td>
+</tr>
+<tr>
+<td>CS07(瑞典物品在中国)</td>
+<td>空白</td>
+<td>与 BLK-02 同源,优先补</td>
+</tr>
+<tr>
+<td>PERIOD 19 世纪</td>
+<td>空白</td>
+<td>传教/摄影/收藏线索待查</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-编码约定">5. 编码约定</h2>
+<ul>
+<li>类目代码用<strong>固定短码</strong>(BLK-01…, CS01…, CLS-A…, RLG-BUD-01…),不加语义新词;新叶子编号追加,永不重用已弃用代码。</li>
+<li>实体 ID 沿用 SRC-/OBJ-/COL-/PER-/INS-/PLC-/EVT-/QST-/CLM-/PRJ- + 6 位序号(对话 [13])。</li>
+<li><strong>命名空间(2026-12-29 已解决,<code>decisions.md</code> #17):</strong> 宗教维度类目码原为 <code>REL-*</code>,与 <code>database/seed.yaml</code> 的关系 ID <code>REL-0000xx</code>(DB04 非事件关系)同前缀。schema v0.3 起宗教类目改码为 <code>RLG-BUD-*</code> / <code>RLG-DAO-*</code> / <code>RLG-OTH</code>,关系 ID 不变;旧码 <code>REL-BUD|DAO|OTH</code> 视为 <code>RLG-*</code> 的别名,按「只重定向、不删除」保留可解析,不再用于新记录。</li>
+</ul>
+<h2 id="6-更新规则随时更新的契约">6. 更新规则(随时更新的契约)</h2>
+<ol>
+<li><strong>新增类目节点</strong>:先在本文件与 <code>.harness/decisions.md</code> 提案(人类批准)→ 更新本树 → 再让记录挂到新节点。不悄悄改树。</li>
+<li><strong>新增记录</strong>:按 <code>schema/03-entry-templates.md</code> 的 YAML 模板写入 <code>sources-archives/registry/</code>(Markdown 为人类界面)或 <code>database/seed.yaml</code>(机器种子)→ 跑 <code>load.py</code> 重建库与图谱(幂等,可重复执行)。</li>
+<li><strong>修改事实</strong>:改登记区原文 + 台账追加一行;数据库只重建、不手改(派生层,见 M2.12)。</li>
+<li><strong>弃用类目</strong>:只重定向、不删除;旧记录保持可解析。</li>
+</ol>
+</article>
+<div class="pager"><a href="literature-review.html">← <span class="i18n-zh">文献综述(中英对读)</span><span class="i18n-en">Literature Review</span></a><a href="er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1045 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="数据字典" data-title-en="Data Dictionary">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据字典 / Data Dictionary · Past &amp; Pieces</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="">
+<header class="topbar">
+  <a class="brand" href="../index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="../index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="../pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="../pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="../pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="../pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="../pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="../pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="../pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="../pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="../pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="../pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="../registry.html"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="../graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="../pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="../pages/data-dictionary.html" class="active"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="../pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="../pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="../pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="../pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="../pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="../pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="../pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="../pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content ">
+<div class="doc-head"><span class="crumb">data-infrastructure/schema/02-data-dictionary.md</span><div class="doc-title"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></div><div class="doc-sum"><span class="i18n-zh">DB01–DB05 全表字段、词表、入库校验</span><span class="i18n-en">DB01–DB05 fields, vocabularies, intake validation</span></div></div>
+<article class="doc">
+<h1 id="02-data-dictionary-数据字典">02 · Data Dictionary · 数据字典</h1>
+<blockquote>
+<p>字段类型约定:<code>text</code>(自由文本,建议多语言时用 NAM 表)、<code>fuzzy_date</code>(见 01 §6)、<code>enum</code>(词表见文末)、<code>ref</code>(外键 → 实体 ID)、<code>json</code>(结构化子对象)、<code>bool</code>、<code>int</code>、<code>float</code>、<code>timestamp</code>。
+必填(NOT NULL)字段标注 ★;其余可空但登记时应尽量填写。<strong>所有 <code>★</code> 字段缺一则记录不可入库。</strong>
+<strong>版本:</strong> v0.3(2026-12-29,<code>decisions.md</code> #17;增量变更,只增不删):§1 新增 <code>schema_version</code> 行并说明权利三枚举的默认值;§5 <code>independence</code> 改为三态、<code>claim</code>/<code>claim_support</code> 记 <code>schema_version</code>;§6 <code>event_type += designation</code>、新增 <code>institution_type</code> 词表行(含 <code>company</code>);弃用 ID 机制见 §7.7。
+<strong>v0.2</strong>(2026-12-28):§1 / §6 <code>access_status</code> 增加 <code>unknown</code>(未打开、可访问性未核的检索级来源)。
+入库后的机器校验:<code>../database/validate.py</code>(硬门;含模式版本与弃用 ID 检查)。迁移记录亦见 <code>database/schema.sql</code> 头部与库内 <code>schema_meta</code> 表。</p>
+</blockquote>
+<h2 id="1-db01-sources-literature来源资料表-src">§1 DB01 · Sources &amp; Literature(来源资料表 SRC)</h2>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>source_id ★</td>
+<td>text</td>
+<td>PK,格式 <code>SRC-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>title ★</td>
+<td>text</td>
+<td></td>
+<td>资料标题(显示语言)</td>
+</tr>
+<tr>
+<td>original_title</td>
+<td>text</td>
+<td></td>
+<td>原始语言标题</td>
+</tr>
+<tr>
+<td>creator</td>
+<td>text</td>
+<td></td>
+<td>作者/机构/形成者</td>
+</tr>
+<tr>
+<td>source_category ★</td>
+<td>enum S01–S08</td>
+<td></td>
+<td>官方机构资料/原始历史档案/学术文献/收藏目录/图像资料/数字资源/政策与规范/口述与实践资料(对话 [13] 2.1)</td>
+</tr>
+<tr>
+<td>source_type ★</td>
+<td>text</td>
+<td></td>
+<td>细分:档案/论文/书籍/网页/数据库/照片…</td>
+</tr>
+<tr>
+<td>publication_date</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>出版或形成时间</td>
+</tr>
+<tr>
+<td>historical_period</td>
+<td>text</td>
+<td></td>
+<td>资料所涉及的历史时期(可与出版时间不同)</td>
+</tr>
+<tr>
+<td>language ★</td>
+<td>text</td>
+<td>ISO 639-1 或 BCP47;双语来源以 <code>+</code> 连接(如 <code>ja+en</code>)</td>
+<td>资料语言(引用语言保留原文;引文须与来源所登记语言之一的文字一致)</td>
+</tr>
+<tr>
+<td>repository</td>
+<td>ref INS-</td>
+<td></td>
+<td>保存机构</td>
+</tr>
+<tr>
+<td>collection_id</td>
+<td>ref COL-</td>
+<td></td>
+<td>所属档案系列或收藏</td>
+</tr>
+<tr>
+<td>identifier</td>
+<td>text</td>
+<td></td>
+<td>档案号 / DOI / ISBN</td>
+</tr>
+<tr>
+<td>url ★</td>
+<td>text</td>
+<td></td>
+<td>官方网址或数字对象链接</td>
+</tr>
+<tr>
+<td>access_status ★</td>
+<td>enum</td>
+<td>open / restricted / by_request / not_digitized / unknown</td>
+<td>开放 / 限制 / 需申请 / 未数字化(对话 [13] 4.1);unknown = 未打开、可访问性未核(v0.2)</td>
+</tr>
+<tr>
+<td>access_date ★</td>
+<td>date</td>
+<td></td>
+<td>访问日期(M4:溯源必填)</td>
+</tr>
+<tr>
+<td>content_summary</td>
+<td>text</td>
+<td></td>
+<td>内容摘要(注明是摘要,引用须回原文)</td>
+</tr>
+<tr>
+<td>rights</td>
+<td>text</td>
+<td></td>
+<td>版权与使用限制</td>
+</tr>
+<tr>
+<td>copyright_holder</td>
+<td>text</td>
+<td></td>
+<td>版权持有人(对话 [13] 10.3)</td>
+</tr>
+<tr>
+<td>license</td>
+<td>text</td>
+<td></td>
+<td>许可(CC0/CC BY/© 保留…)</td>
+</tr>
+<tr>
+<td>download_permitted</td>
+<td>enum</td>
+<td>yes / no / unknown</td>
+<td>下载权限</td>
+</tr>
+<tr>
+<td>display_permitted</td>
+<td>enum</td>
+<td>yes / no / unknown</td>
+<td>公开展示权限</td>
+</tr>
+<tr>
+<td>ai_training_permitted</td>
+<td>enum</td>
+<td>yes / no / unknown</td>
+<td>AI 训练使用权限(对话 [13] 10.3)</td>
+</tr>
+<tr>
+<td>file_checksum</td>
+<td>text</td>
+<td></td>
+<td>原始文件校验值(SHA-256)</td>
+</tr>
+<tr>
+<td>file_location</td>
+<td>text</td>
+<td></td>
+<td>原始文件保存位置(本地/对象存储路径)</td>
+</tr>
+<tr>
+<td>evidence_level</td>
+<td>enum E1–E5</td>
+<td></td>
+<td>证据等级(对话 [9] 7.2)</td>
+</tr>
+<tr>
+<td>verification_status</td>
+<td>enum</td>
+<td>Discovered/Extracted/Verified/Partially Verified/Disputed/Unverified/Rejected</td>
+<td>核实状态(对话 [13] 6.1)</td>
+</tr>
+<tr>
+<td>reliability_notes</td>
+<td>text</td>
+<td></td>
+<td>来源质量说明(类型、形成背景、具体支持什么事实——不打笼统可信度分)</td>
+</tr>
+<tr>
+<td>last_checked_at</td>
+<td>timestamp</td>
+<td></td>
+<td>最后核查时间</td>
+</tr>
+<tr>
+<td>schema_version</td>
+<td>text</td>
+<td></td>
+<td>该记录提取时所用的数据字典版本(v0.3 起由加载器写入;整库版本见 <code>schema_meta</code>)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>权利三枚举的默认值(v0.3):</strong> <code>download_permitted</code> / <code>display_permitted</code> / <code>ai_training_permitted</code> 未登记时,加载器写入 <code>unknown</code>(= 未查明,不是「允许」也不是「禁止」);<code>license</code> 未登记时留空,由 <code>validate.py</code> 逐条报出。</p>
+</blockquote>
+<h2 id="2-db02-heritage-objects-collections对象-obj-收藏-col">§2 DB02 · Heritage Objects &amp; Collections(对象 OBJ / 收藏 COL)</h2>
+<h3 id="obj-遗产对象表">OBJ 遗产对象表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>object_id ★</td>
+<td>text</td>
+<td>PK,<code>OBJ-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>object_name ★</td>
+<td>text</td>
+<td></td>
+<td>对象名称(规范显示名,多语言见 NAM)</td>
+</tr>
+<tr>
+<td>original_name</td>
+<td>text</td>
+<td></td>
+<td>原始名称</td>
+</tr>
+<tr>
+<td>alternative_names</td>
+<td>json</td>
+<td>[ {name, language, name_type, source_id} ]</td>
+<td>其他名称</td>
+</tr>
+<tr>
+<td>object_type ★</td>
+<td>enum</td>
+<td>artifact / fossil / specimen / instrument / building / garden / craft / other</td>
+<td>文物/化石/科学标本/历史仪器/建筑/园林/工艺品/其他</td>
+</tr>
+<tr>
+<td>material</td>
+<td>text</td>
+<td></td>
+<td>材料</td>
+</tr>
+<tr>
+<td>production_date</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>制作年代(模糊日期结构)</td>
+</tr>
+<tr>
+<td>origin_place_id</td>
+<td>ref PLC-</td>
+<td></td>
+<td>可能的原产地(≠确定事实,可能有争议)</td>
+</tr>
+<tr>
+<td>current_location_id</td>
+<td>ref PLC-</td>
+<td></td>
+<td>当前所在地点</td>
+</tr>
+<tr>
+<td>collection_id</td>
+<td>ref COL-</td>
+<td></td>
+<td>所属收藏</td>
+</tr>
+<tr>
+<td>collector_id</td>
+<td>ref PER-</td>
+<td></td>
+<td>收藏者/采集者(可多个,经 EVT_PARTICIPANT)</td>
+</tr>
+<tr>
+<td>creator_id</td>
+<td>ref PER-</td>
+<td></td>
+<td>制作者</td>
+</tr>
+<tr>
+<td>provenance_status</td>
+<td>enum</td>
+<td>none / partial / researched / disputed</td>
+<td>来源研究状态</td>
+</tr>
+<tr>
+<td>conservation_status</td>
+<td>text</td>
+<td></td>
+<td>保存状态</td>
+</tr>
+<tr>
+<td>digital_status</td>
+<td>enum</td>
+<td>not_digitized / partially / fully</td>
+<td>数字化状态</td>
+</tr>
+<tr>
+<td>description</td>
+<td>text</td>
+<td></td>
+<td>描述</td>
+</tr>
+<tr>
+<td>significance</td>
+<td>text</td>
+<td></td>
+<td>研究价值(评价类,与事实分列)</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>对应来源记录(证据指针)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="col-收藏表">COL 收藏表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>collection_id ★</td>
+<td>text</td>
+<td>PK,<code>COL-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>collection_name ★</td>
+<td>text</td>
+<td></td>
+<td>收藏名称(多语言见 NAM)</td>
+</tr>
+<tr>
+<td>holding_institution</td>
+<td>ref INS-</td>
+<td></td>
+<td>保存机构</td>
+</tr>
+<tr>
+<td>collection_type</td>
+<td>enum</td>
+<td>museum / private / university / archive / other</td>
+<td></td>
+</tr>
+<tr>
+<td>size_estimate</td>
+<td>text</td>
+<td></td>
+<td>规模(注明口径与来源,集合级)</td>
+</tr>
+<tr>
+<td>formation_period</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>形成时期</td>
+</tr>
+<tr>
+<td>legal_basis</td>
+<td>text</td>
+<td></td>
+<td>法律依据(协议/捐赠…,法律主张单独登记 CLM)</td>
+</tr>
+<tr>
+<td>description</td>
+<td>text</td>
+<td></td>
+<td>描述</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>证据指针</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-db03-people-institutions-places实体共用设计-nam">§3 DB03 · People, Institutions &amp; Places(实体共用设计 + NAM)</h2>
+<h3 id="per-人物表">PER 人物表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>person_id ★</td>
+<td>text</td>
+<td>PK,<code>PER-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>preferred_name ★</td>
+<td>text</td>
+<td></td>
+<td>规范显示名</td>
+</tr>
+<tr>
+<td>birth_date / death_date</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>生卒(待核时可空)</td>
+</tr>
+<tr>
+<td>occupation</td>
+<td>json</td>
+<td>[text, ...]</td>
+<td>职业/身份</td>
+</tr>
+<tr>
+<td>active_period</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>活动时期</td>
+</tr>
+<tr>
+<td>biography_note</td>
+<td>text</td>
+<td></td>
+<td>生平注记(事实性)</td>
+</tr>
+<tr>
+<td>authority_id</td>
+<td>text</td>
+<td></td>
+<td>VIAF/ORCID/权威 ID(权威优先,M4.12)</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>证据指针</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ins-机构表">INS 机构表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>institution_id ★</td>
+<td>text</td>
+<td>PK,<code>INS-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>official_name ★</td>
+<td>text</td>
+<td></td>
+<td>正式名称(现名)</td>
+</tr>
+<tr>
+<td>historical_names</td>
+<td>json</td>
+<td>[ {name, period, source_id} ]</td>
+<td>历史名称与沿革</td>
+</tr>
+<tr>
+<td>entity_type ★</td>
+<td>enum</td>
+<td>Person/Institution/Organization/Community(对话 [13] 4.2 通用设计)</td>
+<td></td>
+</tr>
+<tr>
+<td>institution_type</td>
+<td>enum</td>
+<td>museum / university / archive / library / research / government / international / other</td>
+<td></td>
+</tr>
+<tr>
+<td>location_id</td>
+<td>ref PLC-</td>
+<td></td>
+<td>所在地</td>
+</tr>
+<tr>
+<td>founded / dissolved</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>成立/变更时间</td>
+</tr>
+<tr>
+<td>authority_id</td>
+<td>text</td>
+<td></td>
+<td>权威 ID</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>证据指针</td>
+</tr>
+</tbody>
+</table>
+<h3 id="plc-地点表">PLC 地点表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>place_id ★</td>
+<td>text</td>
+<td>PK,<code>PLC-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>place_name ★</td>
+<td>text</td>
+<td></td>
+<td>地点名(多语言见 NAM)</td>
+</tr>
+<tr>
+<td>place_type</td>
+<td>enum</td>
+<td>site / city / building / region / country / geopark / other</td>
+<td></td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>text</td>
+<td></td>
+<td>经纬度(注明坐标系与来源)</td>
+</tr>
+<tr>
+<td>parent_place_id</td>
+<td>ref PLC-</td>
+<td></td>
+<td>层级归属(rel: part_of)</td>
+</tr>
+<tr>
+<td>authority_id</td>
+<td>text</td>
+<td></td>
+<td>Getty TGN / GeoNames / Pleiades(权威优先)</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>证据指针</td>
+</tr>
+</tbody>
+</table>
+<h3 id="nam-实体名称表多语言对话-13-73">NAM 实体名称表(多语言,对话 [13] 7.3)</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>name_id ★</td>
+<td>text</td>
+<td>PK,<code>NAM-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>entity_id ★</td>
+<td>ref(任一实体)</td>
+<td>FK 指向实体表</td>
+<td>名称所属实体</td>
+</tr>
+<tr>
+<td>name ★</td>
+<td>text</td>
+<td></td>
+<td>名称(原文,不翻译)</td>
+</tr>
+<tr>
+<td>language ★</td>
+<td>text</td>
+<td>ISO 639-1</td>
+<td>语言</td>
+</tr>
+<tr>
+<td>name_type ★</td>
+<td>enum</td>
+<td>preferred / original / historical / translated / alias</td>
+<td>名称类型</td>
+</tr>
+<tr>
+<td>source_id</td>
+<td>ref SRC-</td>
+<td></td>
+<td>该名称出处的来源</td>
+</tr>
+</tbody>
+</table>
+<p>示例(对话 [13] 7.3):<code>PER-000001</code> 关联 <code>en: Johan Gunnar Andersson (Preferred)</code>、<code>zh: 安特生 (Historical Chinese name)</code>、<code>sv: Johan Gunnar Andersson (Original-language form)</code>。</p>
+<h2 id="4-db04-events-relationships-provenance事件-evt-参与-关系-rel">§4 DB04 · Events, Relationships &amp; Provenance(事件 EVT / 参与 / 关系 REL)</h2>
+<h3 id="evt-事件表">EVT 事件表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>event_id ★</td>
+<td>text</td>
+<td>PK,<code>EVT-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>event_type ★</td>
+<td>enum</td>
+<td>expedition / excavation / collection_formation / transport / accession / transfer / research / exhibition / conservation / cooperation / agreement / digitization / other</td>
+<td>考察/发掘/收藏形成/运输/入藏/转让/研究/展览/修复/合作/协议/数字化</td>
+</tr>
+<tr>
+<td>event_name ★</td>
+<td>text</td>
+<td></td>
+<td>事件名称</td>
+</tr>
+<tr>
+<td>event_date</td>
+<td>fuzzy_date</td>
+<td></td>
+<td>事件时间(模糊日期结构)</td>
+</tr>
+<tr>
+<td>description</td>
+<td>text</td>
+<td></td>
+<td>描述</td>
+</tr>
+<tr>
+<td>source_refs ★</td>
+<td>json</td>
+<td>[src_id, ...]</td>
+<td>证据指针(一个对象可经历很多事件,证据逐事件登记)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="evt_participant-事件参与表db04-关系核心">EVT_PARTICIPANT 事件参与表(DB04 关系核心)</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>participation_id ★</td>
+<td>text</td>
+<td>PK</td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>event_id ★</td>
+<td>ref EVT-</td>
+<td>FK</td>
+<td>事件</td>
+</tr>
+<tr>
+<td>entity_id ★</td>
+<td>ref(OBJ/PER/INS/PLC/COL/SRC)</td>
+<td>FK</td>
+<td>参与实体</td>
+</tr>
+<tr>
+<td>role ★</td>
+<td>enum</td>
+<td>agent/collector/subject/place/origin/recipient/witness/institution/co_participant</td>
+<td>见 01 §3</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rel-关系表非事件性关系">REL 关系表(非事件性关系)</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>relation_id ★</td>
+<td>text</td>
+<td>PK</td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>from_entity_id ★</td>
+<td>ref</td>
+<td>FK</td>
+<td>起点实体</td>
+</tr>
+<tr>
+<td>to_entity_id ★</td>
+<td>ref</td>
+<td>FK</td>
+<td>终点实体</td>
+</tr>
+<tr>
+<td>relation_type ★</td>
+<td>enum</td>
+<td>member_of/located_at/part_of/same_as_authority/alias_of/related_person/supersedes</td>
+<td>见 01 §3</td>
+</tr>
+<tr>
+<td>attested_by</td>
+<td>ref SRC-</td>
+<td></td>
+<td>证据来源</td>
+</tr>
+</tbody>
+</table>
+<h2 id="5-db05-research-questions-evidence主张-clm-支撑-问题-qst">§5 DB05 · Research Questions &amp; Evidence(主张 CLM / 支撑 / 问题 QST)</h2>
+<h3 id="clm-事实主张表">CLM 事实主张表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>claim_id ★</td>
+<td>text</td>
+<td>PK,<code>CLM-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>claim_text ★</td>
+<td>text</td>
+<td></td>
+<td>主张原文(完整句子,含数量/时间/关系)</td>
+</tr>
+<tr>
+<td>claim_type ★</td>
+<td>enum</td>
+<td>historical_fact / scholarly_interpretation / heritage_assessment / legal_claim / normative_recommendation</td>
+<td>事实与解释分离(对话 [13] 10.1)</td>
+</tr>
+<tr>
+<td>verification_status ★</td>
+<td>enum</td>
+<td>Discovered/Extracted/Verified/Partially Verified/Disputed/Unverified/Rejected</td>
+<td>核实状态</td>
+</tr>
+<tr>
+<td>evidence_level</td>
+<td>enum E1–E5</td>
+<td></td>
+<td>支撑证据的最高等级</td>
+</tr>
+<tr>
+<td>scope</td>
+<td>enum</td>
+<td>collection / object / person / institution / event</td>
+<td>主张的覆盖范围(<strong>集合级主张不得自动下放到单件</strong>)</td>
+</tr>
+<tr>
+<td>contradiction_notes</td>
+<td>text</td>
+<td></td>
+<td>相反证据与争议登记</td>
+</tr>
+<tr>
+<td>checked_by / checked_at</td>
+<td>text / timestamp</td>
+<td></td>
+<td>核查人与核查日期(对话 [13] 6.1)</td>
+</tr>
+<tr>
+<td>next_step</td>
+<td>text</td>
+<td></td>
+<td>待解决事项/下一步</td>
+</tr>
+<tr>
+<td>schema_version</td>
+<td>text</td>
+<td></td>
+<td>该主张提取/核实时所用的数据字典版本(v0.3)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="clm_support-证据支撑表">CLM_SUPPORT 证据支撑表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>support_id ★</td>
+<td>text</td>
+<td>PK</td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>claim_id ★</td>
+<td>ref CLM-</td>
+<td>FK</td>
+<td>被支撑的主张</td>
+</tr>
+<tr>
+<td>source_id ★</td>
+<td>ref SRC-</td>
+<td>FK</td>
+<td>来源</td>
+</tr>
+<tr>
+<td>quote</td>
+<td>text</td>
+<td></td>
+<td>原文引述(落到原文片段,不落到摘要,M4.16)</td>
+</tr>
+<tr>
+<td>span</td>
+<td>text</td>
+<td></td>
+<td>定位:页码 / URL 片段 / 档案号</td>
+</tr>
+<tr>
+<td>direction ★</td>
+<td>enum</td>
+<td>supports / contradicts / context</td>
+<td>证据方向</td>
+</tr>
+<tr>
+<td>independence</td>
+<td>三态</td>
+<td></td>
+<td>v0.3:<strong>NULL = 未评估;1 = 独立来源;0 = 与主张对象不独立</strong>(如持有机构对自身收藏的表述、据持有机构提名形成的登记页)。不得默认填 1</td>
+</tr>
+</tbody>
+</table>
+<h3 id="qst-研究问题表">QST 研究问题表</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>类型</th>
+<th>约束</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>question_id ★</td>
+<td>text</td>
+<td>PK,<code>QST-\d{6}</code></td>
+<td>唯一 ID</td>
+</tr>
+<tr>
+<td>question_text ★</td>
+<td>text</td>
+<td></td>
+<td>问题(可溯源到对话/文献)</td>
+</tr>
+<tr>
+<td>status</td>
+<td>enum</td>
+<td>open / investigating / answered / deferred</td>
+<td></td>
+</tr>
+<tr>
+<td>related_claims</td>
+<td>json</td>
+<td>[claim_id, ...]</td>
+<td>相关主张</td>
+</tr>
+<tr>
+<td>related_project</td>
+<td>ref PRJ-</td>
+<td></td>
+<td>所属专题</td>
+</tr>
+<tr>
+<td>source_id</td>
+<td>ref SRC-</td>
+<td></td>
+<td>问题出处</td>
+</tr>
+</tbody>
+</table>
+<h2 id="6-词表汇总枚举值">§6 词表汇总(枚举值)</h2>
+<table>
+<thead>
+<tr>
+<th>词表</th>
+<th>值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>source_category S01–S08</td>
+<td>官方机构资料 · 原始历史档案 · 学术文献 · 收藏目录 · 图像资料 · 数字资源 · 政策与规范 · 口述与实践资料</td>
+</tr>
+<tr>
+<td>access_status</td>
+<td>open / restricted / by_request / not_digitized / unknown(v0.2)</td>
+</tr>
+<tr>
+<td>evidence_level E1–E5</td>
+<td>primary_evidence(E1)/ scholarly_evidence(E2)/ institutional_evidence(E3)/ secondary_reporting(E4)/ preliminary_lead(E5)</td>
+</tr>
+<tr>
+<td>verification_status</td>
+<td>Discovered / Extracted / Verified / Partially_Verified / Disputed / Unverified / Rejected</td>
+</tr>
+<tr>
+<td>claim_type</td>
+<td>historical_fact / scholarly_interpretation / heritage_assessment / legal_claim / normative_recommendation</td>
+</tr>
+<tr>
+<td>event_type</td>
+<td>expedition / excavation / collection_formation / transport / accession / transfer / research / exhibition / conservation / cooperation / agreement / digitization / designation(v0.3) / other</td>
+</tr>
+<tr>
+<td>evt_role</td>
+<td>agent / collector / subject / place / origin / recipient / witness / institution / co_participant</td>
+</tr>
+<tr>
+<td>rel_type</td>
+<td>member_of / located_at / part_of / same_as_authority / alias_of / related_person / supersedes</td>
+</tr>
+<tr>
+<td>name_type</td>
+<td>preferred / original / historical / translated / alias</td>
+</tr>
+<tr>
+<td>institution_type</td>
+<td>museum / university / archive / library / research / government / international / company(v0.3) / other</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-约束与校验规则入库前">§7 约束与校验规则(入库前)</h2>
+<ol>
+<li><code>source_id/url/access_date</code> 三件套缺一 → 拒收(M4)。</li>
+<li>CLM 无任何 CLM_SUPPORT 且状态非 Unverified → 拒收(证据链)。</li>
+<li>日期字段缺 <code>precision</code> 与 <code>expression_original</code> → 拒收(模糊日期不得伪装精确)。</li>
+<li>集合级主张(scope=collection)不得同时指向单件 OBJ 作为直接支撑。</li>
+<li>同实体重复登记须先过实体消歧(NAM 别名核对);不可判的合并交人类门(M4.12)。</li>
+<li><strong>机器校验(v0.2):</strong> 入库后运行 <code>python ../database/validate.py</code>——以上 1–5 中的可机判项(必填、枚举、外键、已核实主张的证据链、登记区↔库覆盖、研究方向敏感性准入)为<strong>硬门</strong>,不过即非零退出、不得发布;其余为软警告,每次逐条过目。</li>
+<li><strong>弃用 ID(v0.3,schema-evolution):</strong> 同一实体出现重复 ID 时,在 <code>database/seed.yaml</code> 登记一条 <code>alias_of</code> 关系(旧 ID → 规范 ID)即完成弃用——旧 ID 保持可解析、描述标注「已弃用 · 重定向」、类目转给规范 ID;弃用 ID 不得再用于事件参与、收藏归属、地点层级等位置(<code>validate.py</code> H8)。永不删除旧 ID。每次模式变更须同步三处:本文件版本、<code>database/schema.sql</code> 头部迁移记录、<code>database/load.py</code> 的 <code>SCHEMA_HISTORY</code>(<code>validate.py</code> H7 校验一致)。</li>
+</ol>
+</article>
+<div class="pager"><a href="er-model.html">← <span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a><a href="entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span> →</a></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="../assets/i18n.js"></script>
+
+</body>
+</html>

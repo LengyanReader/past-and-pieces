@@ -1,0 +1,700 @@
+[
+ {
+  "id": "REL-000001",
+  "from": "COL-000001",
+  "to": "INS-000001",
+  "type": "located_at",
+  "attested_by": "SRC-000001",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000002",
+  "from": "COL-000002",
+  "to": "INS-000002",
+  "type": "located_at",
+  "attested_by": "SRC-000005",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000003",
+  "from": "COL-000004",
+  "to": "INS-000012",
+  "type": "located_at",
+  "attested_by": "SRC-000023",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000004",
+  "from": "COL-000005",
+  "to": "INS-000002",
+  "type": "located_at",
+  "attested_by": "SRC-000004",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000005",
+  "from": "COL-000006",
+  "to": "INS-000010",
+  "type": "located_at",
+  "attested_by": "SRC-000026",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000006",
+  "from": "OBJ-000001",
+  "to": "COL-000001",
+  "type": "member_of",
+  "attested_by": "SRC-000003",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000007",
+  "from": "OBJ-000002",
+  "to": "COL-000001",
+  "type": "member_of",
+  "attested_by": "SRC-000003",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000008",
+  "from": "OBJ-000005",
+  "to": "COL-000004",
+  "type": "member_of",
+  "attested_by": null,
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000009",
+  "from": "OBJ-000003",
+  "to": "INS-000002",
+  "type": "located_at",
+  "attested_by": "SRC-000030",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000010",
+  "from": "OBJ-000004",
+  "to": "INS-000003",
+  "type": "located_at",
+  "attested_by": "SRC-000031",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000011",
+  "from": "PLC-000007",
+  "to": "PLC-000002",
+  "type": "part_of",
+  "attested_by": "SRC-000017",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000012",
+  "from": "PER-000001",
+  "to": "INS-000007",
+  "type": "member_of",
+  "attested_by": "SRC-000001",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000013",
+  "from": "PER-000002",
+  "to": "INS-000007",
+  "type": "member_of",
+  "attested_by": "SRC-000001",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000014",
+  "from": "PER-000003",
+  "to": "INS-000001",
+  "type": "member_of",
+  "attested_by": "SRC-000003",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000015",
+  "from": "INS-000008",
+  "to": "INS-000016",
+  "type": "alias_of",
+  "attested_by": "SRC-000015",
+  "kind": "relation"
+ },
+ {
+  "id": "REL-000016",
+  "from": "INS-000009",
+  "to": "PLC-000005",
+  "type": "alias_of",
+  "attested_by": "SRC-000003",
+  "kind": "relation"
+ },
+ {
+  "from": "EVT-000001",
+  "to": "COL-000001",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000001",
+  "to": "INS-000001",
+  "type": "role:recipient",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000001",
+  "to": "PER-000001",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000001",
+  "to": "PER-000002",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000002",
+  "to": "COL-000001",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000002",
+  "to": "INS-000006",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000002",
+  "to": "PER-000007",
+  "type": "role:institution",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000003",
+  "to": "OBJ-000001",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000003",
+  "to": "PER-000003",
+  "type": "role:collector",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000003",
+  "to": "PLC-000005",
+  "type": "role:place",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000004",
+  "to": "COL-000002",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000004",
+  "to": "PER-000001",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000004",
+  "to": "PLC-000007",
+  "type": "role:place",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000005",
+  "to": "COL-000004",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000005",
+  "to": "INS-000012",
+  "type": "role:institution",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000005",
+  "to": "PER-000012",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000005",
+  "to": "PER-000013",
+  "type": "role:co_participant",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000006",
+  "to": "COL-000004",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000006",
+  "to": "INS-000013",
+  "type": "role:recipient",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000007",
+  "to": "INS-000025",
+  "type": "role:agent",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000007",
+  "to": "PLC-000008",
+  "type": "role:place",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000008",
+  "to": "INS-000011",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000009",
+  "to": "COL-000003",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000010",
+  "to": "COL-000001",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "EVT-000010",
+  "to": "OBJ-000001",
+  "type": "role:subject",
+  "kind": "event"
+ },
+ {
+  "from": "CLM-000001",
+  "to": "SRC-000001",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000001",
+  "to": "SRC-000002",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000001",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000002",
+  "to": "SRC-000001",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000002",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000003",
+  "to": "SRC-000001",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000003",
+  "to": "SRC-000002",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000003",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000004",
+  "to": "SRC-000001",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000004",
+  "to": "SRC-000002",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000004",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000005",
+  "to": "SRC-000001",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000005",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000006",
+  "to": "SRC-000005",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000007",
+  "to": "SRC-000004",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000008",
+  "to": "SRC-000004",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000008",
+  "to": "SRC-000005",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000009",
+  "to": "SRC-000007",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000010",
+  "to": "SRC-000008",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000011",
+  "to": "SRC-000032",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000011",
+  "to": "SRC-000033",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000012",
+  "to": "SRC-000021",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000012",
+  "to": "SRC-000027",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000013",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000014",
+  "to": "SRC-000020",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000015",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000016",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000017",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000018",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000019",
+  "to": "SRC-000023",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000020",
+  "to": "SRC-000023",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000022",
+  "to": "SRC-000005",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000022",
+  "to": "SRC-000019",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000023",
+  "to": "SRC-000023",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000024",
+  "to": "SRC-000029",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000027",
+  "to": "SRC-000028",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000028",
+  "to": "SRC-000027",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000029",
+  "to": "SRC-000030",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000030",
+  "to": "SRC-000031",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000032",
+  "to": "SRC-000023",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000101",
+  "to": "SRC-000022",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000102",
+  "to": "SRC-000025",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000103",
+  "to": "SRC-000026",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000104",
+  "to": "SRC-000023",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000105",
+  "to": "SRC-000024",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000105",
+  "to": "SRC-000034",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000107",
+  "to": "SRC-000007",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000108",
+  "to": "SRC-000003",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000108",
+  "to": "SRC-000005",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000108",
+  "to": "SRC-000032",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000109",
+  "to": "SRC-000007",
+  "type": "evidence:context",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000109",
+  "to": "SRC-000036",
+  "type": "evidence:context",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000110",
+  "to": "SRC-000023",
+  "type": "evidence:context",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000111",
+  "to": "SRC-000037",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000112",
+  "to": "SRC-000008",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000113",
+  "to": "SRC-000037",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000114",
+  "to": "SRC-000008",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000114",
+  "to": "SRC-000043",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000115",
+  "to": "SRC-000038",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000116",
+  "to": "SRC-000040",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000117",
+  "to": "SRC-000041",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000118",
+  "to": "SRC-000042",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000119",
+  "to": "SRC-000043",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000120",
+  "to": "SRC-000044",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000121",
+  "to": "SRC-000045",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000122",
+  "to": "SRC-000047",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000123",
+  "to": "SRC-000048",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000124",
+  "to": "SRC-000049",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000125",
+  "to": "SRC-000050",
+  "type": "evidence:supports",
+  "kind": "support"
+ },
+ {
+  "from": "CLM-000126",
+  "to": "SRC-000051",
+  "type": "evidence:supports",
+  "kind": "support"
+ }
+]

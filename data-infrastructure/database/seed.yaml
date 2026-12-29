@@ -1,0 +1,194 @@
+# 机器种子数据(实体/事件/关系/类目挂接)——与 registry Markdown 同源同规,经 load.py 入库
+# 来源引用只写已在 registry 登记的 SRC-/CLM- 编号;新增事实先登记再引用。
+
+collections:
+  - {id: COL-000001, name: "Lagrelius Collection", en: "Lagrelius Collection", zh: "Lagrelius 收藏",
+     holder: INS-000001, type: university, size: "约 6,000 件中国化石(IUGS 口径);约 20,000 件标本(UU 口径,待查)",
+     formation: "1918-1923", legal: "中瑞双边政府协议(常设)", srcs: [SRC-000001, SRC-000003],
+     classes: [CS02, CS02-A, CLS-A, BLK-07]}
+  - {id: COL-000002, name: "Andersson Collection", zh: "安特生收藏",
+     holder: INS-000002, type: museum, size: "约 55,000 件(馆藏过半)", formation: "1920-1926",
+     legal: "1926 年瑞典部分成为建馆基础", srcs: [SRC-000005],
+     classes: [CS01, CS01-A, CLS-A, BLK-01]}
+  - {id: COL-000003, name: "Gripsholmsservisen", zh: "Gripsholm 餐具组",
+     holder: INS-000020, type: other, subtype: "royal(王室收藏;词表 v0.1 无此项)", size: "原 700+ 件;存世分藏 Nationalmuseum/ÖM/王室",
+     formation: "约 1775-1776", srcs: [SRC-000025],
+     classes: [CS05, CS05-A, CLS-B, BLK-04]}
+  - {id: COL-000004, name: "Hedin / Sino-Swedish Expedition Collection", zh: "赫定收藏(西北考查团)",
+     holder: INS-000012, type: museum, size: "最大宗,入藏号 1935.50", formation: "1927-1935",
+     legal: "考古材料 1950 年代初依协议归还中国", srcs: [SRC-000023],
+     classes: [CS02-B, CLS-A, BLK-03, RLG-BUD-02]}
+  - {id: COL-000005, name: "Kinasamlingen, ÖM", zh: "远东文物博物馆中国收藏",
+     holder: INS-000002, type: museum, size: "约 30,000 件(馆外最大)", srcs: [SRC-000004],
+     classes: [CS01, CLS-A, BLK-01]}
+  - {id: COL-000006, name: "Röhsska Chinese Collection", zh: "Röhsska 中国收藏",
+     holder: INS-000010, type: museum, size: "欧洲最古老之一;Banshan 陶器(前 2500 年)为最老藏品",
+     formation: "1900 年代初(Wulff 采集之旅)", srcs: [SRC-000026, SRC-000020],
+     classes: [CS01-B, CLS-A, BLK-01]}
+
+objects:
+  - {id: OBJ-000001, name: "Peking Man teeth (4)", zh: "北京人牙齿(4 枚)",
+     type: fossil, period: "约 40 万年前", collection: COL-000001,
+     significance: "二战前周口店发掘的唯一现存遗物;2011 年开箱再发现 1 枚",
+     srcs: [SRC-000003, SRC-000001], classes: [CS02, CLS-A, BLK-07]}
+  - {id: OBJ-000002, name: "Euhelopus zdanskyi", zh: "师氏盘足龙(世界唯一标本)",
+     type: fossil, collection: COL-000001, significance: "最早被描述的两件中国恐龙之一;世界唯一标本",
+     srcs: [SRC-000003, SRC-000001], classes: [CS02, CLS-A, BLK-07]}
+  - {id: OBJ-000003, name: "Buddha figure (Sui)", zh: "隋代佛像(编号 100928)",
+     type: artifact, subtype: sculpture, period: "隋(581-618)", holder: INS-000002,
+     note: "头手已失;kulturarvsdata 记录原文见 SRC-000030",
+     srcs: [SRC-000030], classes: [CS01, CLS-B, BLK-01, RLG-BUD-01]}
+  - {id: OBJ-000004, name: "Yao Daoist ritual paintings", zh: "瑶族道教仪式画(两幅主神像)",
+     type: artifact, subtype: painting, period: "约 1880 年绘于老挝北部(中国画师);1964/1967 征集", holder: INS-000003,
+     srcs: [SRC-000031], classes: [CLS-H, RLG-DAO-01, BLK-01]}
+  - {id: OBJ-000005, name: "Manjushri sculpture (Hedin, unverified)", zh: "铜鎏金文殊菩萨像(赫定收藏;未核实)",
+     type: artifact, subtype: sculpture, collection: COL-000004,
+     note: "未核实(E5):仅见对话 [3] 的 ChatGPT 表述;2026-12-29 回源核验,SRC-000023 未载此物件(见 CLM-000110);目录核实前不得引用",
+     classes: [CLS-A, RLG-BUD-02, BLK-01]}
+
+places:
+  - {id: PLC-000007, name: "Yangshao", zh: "仰韶村", type: site, parent: PLC-000002,
+     srcs: [SRC-000017], classes: [CS03, CLS-C, BLK-03]}
+  - {id: PLC-000008, name: "Shanghai", zh: "上海", type: city, srcs: [SRC-000029],
+     classes: [CS07, CLS-E, BLK-02]}
+
+institutions:
+  - {id: INS-000025, name: "Svenska Tändsticks AB (Swedish Match)", zh: "瑞典火柴公司",
+     type: company, founded: "1917(合并成立)", srcs: [SRC-000029],
+     classes: [CS07, CLS-E, BLK-02]}
+
+events:
+  - {id: EVT-000001, type: transport, name: "1918-1923: 800+ 箱化石运抵乌普萨拉",
+     period: "1918年至1923年间", earliest: "1918", latest: "1923", precision: year,
+     srcs: [SRC-000001, SRC-000003],
+     parts: [{e: COL-000001, r: subject}, {e: INS-000001, r: recipient},
+             {e: PER-000001, r: agent}, {e: PER-000002, r: agent}],
+     classes: [CS02, BLK-07, PERIOD-20A]}
+  - {id: EVT-000002, type: designation, name: "2026: IUGS Global Geological Heritage Collection 认定",
+     period: "2026", srcs: [SRC-000001, SRC-000002],
+     parts: [{e: COL-000001, r: subject}, {e: INS-000006, r: agent}, {e: PER-000007, r: institution}],
+     classes: [CS02, BLK-07, PERIOD-21]}
+  - {id: EVT-000003, type: excavation, name: "1921: 周口店发掘,发现北京人牙齿",
+     period: "1921", earliest: "1921", latest: "1921", precision: year,
+     srcs: [SRC-000003],
+     parts: [{e: PER-000003, r: collector}, {e: PLC-000005, r: place}, {e: OBJ-000001, r: subject}],
+     classes: [CS03, CLS-C, BLK-03, PERIOD-20A]}
+  - {id: EVT-000004, type: excavation, name: "1920-1924: 安特生考古调查(50+ 遗址,含仰韶)",
+     period: "1920-1924", srcs: [SRC-000005],
+     parts: [{e: PER-000001, r: agent}, {e: PLC-000007, r: place}, {e: COL-000002, r: subject}],
+     classes: [CS03, CLS-C, BLK-03, PERIOD-20A]}
+  - {id: EVT-000005, type: expedition, name: "1927-1935: 中瑞西北科学考查团",
+     period: "1927-1935", srcs: [SRC-000023],
+     parts: [{e: PER-000012, r: agent}, {e: PER-000013, r: co_participant},
+             {e: INS-000012, r: institution}, {e: COL-000004, r: subject}],
+     classes: [CS02-B, CLS-C, BLK-03, PERIOD-20A, RLG-BUD-02]}
+  - {id: EVT-000006, type: transfer, name: "1950 年代初: 西北考查团考古材料分批归还中国",
+     period: "1950 年代初", srcs: [SRC-000023],
+     parts: [{e: COL-000004, r: subject}, {e: INS-000013, r: recipient}],
+     classes: [CS02-B, BLK-06, PERIOD-20B]}
+  - {id: EVT-000007, type: transfer, name: "1928-09: 瑞典火柴收购上海日资燧生厂,以瑞典机器重建",
+     period: "1928-09", srcs: [SRC-000029],
+     parts: [{e: INS-000025, r: agent}, {e: PLC-000008, r: place}],
+     classes: [CS07, CLS-E, BLK-02, PERIOD-20A]}
+  - {id: EVT-000008, type: agreement, name: "1753-07-24: 中国宫赠礼(Adolf Fredrik 赠 Lovisa Ulrika)",
+     period: "1753-07-24", srcs: [SRC-000022, SRC-000010],
+     parts: [{e: INS-000011, r: subject}],
+     classes: [CS06, CS06-A, CLS-G, BLK-05, PERIOD-17]}
+  - {id: EVT-000009, type: accession, name: "1776: Gripsholm 餐具组随 Terra Nova 号抵哥德堡",
+     period: "1776", srcs: [SRC-000025],
+     parts: [{e: COL-000003, r: subject}],
+     classes: [CS05, CS05-A, CLS-B, BLK-04, PERIOD-17]}
+  - {id: EVT-000010, type: research, name: "2011: 开封未启箱,再发现北京人牙齿 1 枚",
+     period: "2011", srcs: [SRC-000003],
+     parts: [{e: COL-000001, r: subject}, {e: OBJ-000001, r: subject}],
+     classes: [CS02, BLK-07, PERIOD-21]}
+
+relations:
+  - {id: REL-000001, from: COL-000001, to: INS-000001, type: located_at, att: SRC-000001}
+  - {id: REL-000002, from: COL-000002, to: INS-000002, type: located_at, att: SRC-000005}
+  - {id: REL-000003, from: COL-000004, to: INS-000012, type: located_at, att: SRC-000023}
+  - {id: REL-000004, from: COL-000005, to: INS-000002, type: located_at, att: SRC-000004}
+  - {id: REL-000005, from: COL-000006, to: INS-000010, type: located_at, att: SRC-000026}
+  - {id: REL-000006, from: OBJ-000001, to: COL-000001, type: member_of, att: SRC-000003}
+  - {id: REL-000007, from: OBJ-000002, to: COL-000001, type: member_of, att: SRC-000003}
+  - {id: REL-000008, from: OBJ-000005, to: COL-000004, type: member_of}   # 2026-12-29:原 att SRC-000023 不载此物件,撤回出处
+  - {id: REL-000009, from: OBJ-000003, to: INS-000002, type: located_at, att: SRC-000030}
+  - {id: REL-000010, from: OBJ-000004, to: INS-000003, type: located_at, att: SRC-000031}
+  - {id: REL-000011, from: PLC-000007, to: PLC-000002, type: part_of, att: SRC-000017}
+  - {id: REL-000012, from: PER-000001, to: INS-000007, type: member_of, att: SRC-000001}
+  - {id: REL-000013, from: PER-000002, to: INS-000007, type: member_of, att: SRC-000001}
+  - {id: REL-000014, from: PER-000003, to: INS-000001, type: member_of, att: SRC-000003}
+  # 重复实体(2026-12-28 复核发现):同一真实实体曾获两个 ID。按 M4.12 / schema-evolution「只重定向、不删除」,
+  # 保留旧 ID 作历史引用,用 alias_of 记录归并;是否弃用旧 ID 由人工决定(见 tasks/PLAN.md)。
+  - {id: REL-000015, from: INS-000008, to: INS-000016, type: alias_of, att: SRC-000015}
+  - {id: REL-000016, from: INS-000009, to: PLC-000005, type: alias_of, att: SRC-000003}
+
+# ---- 登记区元数据与主张的范围分类(2026-12-28) ----
+# claim_type 沿用 CLM.md 的文件约定(只登记历史事实主张);scope 由 agent 按主张文本分类;
+# checked_by 如实记录执行核实的核查者 —— 是 agent,不是人;人工复核(human_reviewed)尚未记录。
+registry_meta:
+  claims:
+    claim_type: historical_fact
+    checked_by: "agent (Claude Code) · 人工复核未记录"
+    checked_at: "2026-12-27"
+    human_reviewed: false
+
+claim_meta:
+  CLM-000121: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000122: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000123: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000124: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000125: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000126: {scope: institution, checked_by: "agent (ZCode) 官方页面逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000111: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000112: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000113: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000114: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000115: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000116: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000117: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000118: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000119: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000120: {scope: institution, checked_by: "agent (ZCode) 官方页面族逐字核验 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000001: {scope: collection}
+  CLM-000002: {scope: event}
+  CLM-000003: {scope: collection}
+  CLM-000004: {scope: event, checked_by: "agent (ZCode) 回源核验(措辞收紧) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000005: {scope: object}
+  CLM-000006: {scope: collection, checked_by: "agent (ZCode) 回源核验(原文补全) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000007: {scope: collection}
+  CLM-000008: {scope: event}
+  CLM-000009: {scope: collection}
+  CLM-000010: {scope: institution}
+  CLM-000011: {scope: person, checked_by: "agent (ZCode) 回源核验升级(BMFEA 82 逐字引文) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000012: {scope: event, checked_by: "agent (ZCode) 回源核验(更正 CSC 归属) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000013: {scope: collection}
+  CLM-000101: {scope: object}
+  CLM-000102: {scope: collection}
+  CLM-000103: {scope: collection}
+  CLM-000104: {scope: collection}
+  CLM-000105: {scope: collection, checked_by: "agent (ZCode) 回源核验(来源改指活记录并补证) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000106: {scope: event}
+  CLM-000107: {scope: institution}
+  CLM-000108: {scope: event, checked_by: "agent (ZCode) 回源核验(改写并补挂 SRC-000032) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000109: {scope: institution, checked_by: "agent (ZCode) 登记 · 人工复核未记录", checked_at: "2026-12-28"}
+  CLM-000110: {scope: collection, checked_by: "agent (ZCode) 自 CLM-000032 拆出 · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000014: {scope: collection}
+  CLM-000015: {scope: collection}
+  CLM-000016: {scope: person}
+  CLM-000017: {scope: collection}
+  CLM-000018: {scope: event}
+  CLM-000019: {scope: event, checked_by: "agent (ZCode) 回源核验(概括语移出) · 人工复核未记录", checked_at: "2026-12-29"}
+  CLM-000020: {scope: event}
+  CLM-000021: {scope: event}
+  CLM-000022: {scope: collection}
+  CLM-000023: {scope: object}
+  CLM-000024: {scope: event}
+  CLM-000025: {scope: event}
+  CLM-000026: {scope: event}
+  CLM-000027: {scope: institution}
+  CLM-000028: {scope: institution}
+  CLM-000029: {scope: collection}
+  CLM-000030: {scope: object}
+  CLM-000031: {scope: collection}
+  CLM-000032: {scope: collection, checked_by: "agent (ZCode) 回源核验(拆出 CLM-000110) · 人工复核未记录", checked_at: "2026-12-29"}

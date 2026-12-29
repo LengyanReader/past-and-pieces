@@ -2,11 +2,11 @@
 
 > **依据 · Source of record:** [`raw_ref/chatgpt-share-2026-12-27.md`](../raw_ref/chatgpt-share-2026-12-27.md)(对话全文转写,消息编号 `[n]`)。
 > 本文所有关于项目由来与规划的陈述,均以该对话原文为准;凡原文缺失或未经独立核实之处,一律如实标注。
-> **版本:** v1.0 · 2026-12-27 · 语言约定:中文/英文为主,其他语言(瑞典文、德文、法文等)仅作引用语言。
+> **版本:** v1.1 · 2026-12-28 · 语言约定:中文/英文为主,其他语言(瑞典文、德文、法文等)仅作引用语言。
 
 ## English Executive Summary
 
-**Past & Pieces — 往昔拾遗** is a long-running research workspace (`github.com/LengyanReader/past-and-pieces`) born from a ChatGPT conversation of 2026-12-27 titled *China–Sweden Material Cultural Heritage Exchange* (中瑞物质文化遗产交流). The repository houses the **Global Cultural Heritage Research Initiative** — a multi-year, cross-disciplinary research-and-practice programme. China–Sweden exchange is its *first entry point, not its boundary*; the Uppsala University Master's Programme in Cultural Heritage and Sustainability is one *stage* of the programme, not its container. The programme is organised as: a three-level architecture (global initiative → research programmes → educational stage), the master framework document **D01** (six programmes P01–P06, six research principles), the **China–Sweden Material Heritage Atlas** (Project 01, eight thematic blocks, three priority cases), and **D08**, a data infrastructure of five interconnected databases (DB01 sources & literature, DB02 heritage objects & collections, DB03 people/institutions/places, DB04 events/relationships/provenance, DB05 research questions & evidence) plus a cross-database knowledge graph, with a unified ID system, an evidence-chain discipline, and a stage-A–F build plan. The repo is both a research-material store and a record system of the research process itself. Two assistant replies in the source conversation ([1], [3]) failed to load and are marked missing.
+**Past & Pieces — 往昔拾遗** is a long-running research workspace (`github.com/LengyanReader/past-and-pieces`) born from a ChatGPT conversation of 2026-12-27 titled *China–Sweden Material Cultural Heritage Exchange* (中瑞物质文化遗产交流). The repository houses the **Global Cultural Heritage Research Initiative** — a multi-year, cross-disciplinary research-and-practice programme. China–Sweden exchange is its *first entry point, not its boundary*; the Uppsala University Master's Programme in Cultural Heritage and Sustainability is one *stage* of the programme, not its container. The programme is organised as: a three-level architecture (global initiative → research programmes → educational stage), the master framework document **D01** (six programmes P01–P06, six research principles), the **China–Sweden Material Heritage Atlas** (Project 01, eight thematic blocks, three priority cases), and **D08**, a data infrastructure of five interconnected databases (DB01 sources & literature, DB02 heritage objects & collections, DB03 people/institutions/places, DB04 events/relationships/provenance, DB05 research questions & evidence) plus a cross-database knowledge graph, with a unified ID system, an evidence-chain discipline, and a stage-A–F build plan. The repo is both a research-material store and a record system of the research process itself. Two assistant replies in the source conversation ([1], [3]) had failed to load in the shared page; both were recovered on 2026-12-27 from the user's original transcript (`raw_ref/chatt1.md`). Research directions are screened for sensitivity before they may be proposed (16 directions classified on 2026-12-28).
 
 ---
 
@@ -122,7 +122,7 @@ D01 是整个长期计划的总纲(Framework Version 1.0 · Foundational Archite
 
 **五组长期核心问题:** 遗产如何形成 / 知识如何形成 / 价值如何改变 / 如何保存与管理 / 技术如何改变研究。[11]
 
-> ✅ **核实进度(2026-12-27 更新):** 对话 [11] 引用的核心事实已完成**第一轮独立核实**——IUGS 官方登记页、乌普萨拉大学新闻(2026-11-03 / 2026-12-14)、世界文化博物馆系统(Världskulturmuseerna)官方页面、哥德堡大学图书馆数字档案平台、乌普萨拉大学硕士项目官方页均已访问并引证。Lagrelius 收藏规模(约 6,000 件)、1918–1923 年 800+ 箱运输、中国以外最大收藏、2026 年 IUGS 认定、4 枚北京人牙齿、安特生收藏约 55,000 件等主张已升级为 **Verified(E3 机构资料互证)**;逐条见 [sources-archives/registry/CLM.md](../sources-archives/registry/CLM.md)。尚待核实的(翁文灏的参与、UU 与 IVPP 的合作与三维扫描、馆方档案可预约性)按 E5 保留登记(CLM-000011~013)。
+> ✅ **核实进度(2026-12-27 更新):** 对话 [11] 引用的核心事实已完成**第一轮独立核实**——IUGS 官方登记页、乌普萨拉大学新闻(2026-11-03 / 2026-12-14)、世界文化博物馆系统(Världskulturmuseerna)官方页面、哥德堡大学图书馆数字档案平台、乌普萨拉大学硕士项目官方页均已访问并引证。Lagrelius 收藏规模(约 6,000 件)、1918–1923 年 800+ 箱运输、中国以外最大收藏、2026 年 IUGS 认定、4 枚北京人牙齿、安特生收藏约 55,000 件等主张已升级为 **Verified(E3 机构资料互证)**;逐条见 [sources-archives/registry/CLM.md](../sources-archives/registry/CLM.md)。后续核实轮(2026-12-27)已升级:IVPP 合作与三维扫描 Verified(E3,CLM-000012);翁文灏参与 Partially Verified(CLM-000011;来源为检索级,2026-12-28 复核调整);馆方档案内容 Partially Verified、「可预约访问」仍未核实(CLM-000013)。逐条状态以 `sources-archives/registry/CLM.md` 为准。**独立性提示(2026-12-28):** IUGS 登记页与乌普萨拉大学新闻共享同一批底层文献(Mateer & Lucas 1985 等),上文「机构资料互证」的独立性未经证实——机构自述类证据按 E3 使用,不视为独立第三方。
 
 ### 4.2 中瑞物质文化遗产清单与论文方向(对话 [1]/[3],2026-12-27 恢复)
 
@@ -222,10 +222,12 @@ PostgreSQL 为核心(精确关系、时间、出处、档案编号、证据链);
 
 ## 8. 当前状态与已知缺口 · Current Status & Known Gaps
 
-**当前仓库状态(2026-12-27):**
+**当前仓库状态(2026-12-28 更新):**
 - Git 仓库已建立,remote: `github.com/LengyanReader/past-and-pieces`,首个提交为 Initial commit。
 - 原有内容仅单行 README;本会话新增:本概览文档、`raw_ref/` 对话存档、扩写版 README、harness(`AGENTS.md` + `tasks/` + `.harness/`)。
 - 第二轮新增(用户指令「先保证信息完整准确 → schema → 收集中瑞数据」):D01–D07 文件体系补入 §3.1;核心事实第一轮独立核实(E3,登记于 `sources-archives/registry/`);**D08.1 数据 schema 与字典**(`data-infrastructure/schema/`:ER 模型、数据字典、登记模板);中瑞数据收集第一批种子(8 条来源、13 条主张、9 机构、11 人物、6 地点)。
+- 第三轮新增(2026-12-27 深夜至 12-28):验证轮 1–3;D02 / D04 v0.1;选课计划;类目体系;SQLite 库与图谱导出;文献综述;本地双语阅读台;瑞典语回源手册;风险评估。
+- 第四轮新增(2026-12-28,用户指令「保证信息完备 / 研究方向不触碰敏感话题 / 开放审视」):只读审计;数据层 v0.2——登记区信息全部入库,新增硬门 `data-infrastructure/database/validate.py`;**16 个研究方向的敏感性定级与准入规则**(`docs/THESIS-DIRECTIONS.md` §0)。现状数字以 `validate.py` 输出与 `tasks/PLAN.md` 为准,本节不再逐一维护。
 
 **已知缺口:**
 

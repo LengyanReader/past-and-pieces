@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN" class="lang-zh" data-title-zh="资料来源与主张库" data-title-en="Registry &amp; Claims">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资料来源与主张库 / Registry &amp; Claims · Past &amp; Pieces</title>
+<link rel="stylesheet" href="assets/style.css">
+<script>try{if(localStorage.getItem('hp_lang')==='en')document.documentElement.classList.add('lang-en');}catch(e){}</script>
+</head>
+<body class="wide">
+<header class="topbar">
+  <a class="brand" href="index.html">Past &amp; Pieces <span><span class="i18n-zh">往昔拾遗 · 阅读台</span><span class="i18n-en">Local Reading Desk</span></span></a>
+  <div class="top-right"><span class="topmeta"><span class="i18n-zh">本地静态视图</span><span class="i18n-en">Local static view</span> · build 2026-12-29</span><span class="lang-switch" id="lang-switch"><button type="button" data-lang="zh" class="active">中文</button><button type="button" data-lang="en">EN</button></span></div>
+</header>
+<div class="layout">
+<nav class="sidebar">
+<div class="side-title"><span class="i18n-zh">阅读</span><span class="i18n-en">Reading</span></div>
+<a href="index.html"><span class="i18n-zh">首页</span><span class="i18n-en">Home</span></a>
+<a href="pages/swedish-sources.html"><span class="i18n-zh">瑞典语资料回源</span><span class="i18n-en">Swedish Sources</span></a>
+<a href="pages/risk-assessment.html"><span class="i18n-zh">风险评估</span><span class="i18n-en">Risk Assessment</span></a>
+<a href="pages/project-overview.html"><span class="i18n-zh">项目概览</span><span class="i18n-en">Project Overview</span></a>
+<a href="pages/china-sweden-heritage.html"><span class="i18n-zh">中瑞遗产总览</span><span class="i18n-en">China–Sweden Heritage</span></a>
+<a href="pages/thesis-directions.html"><span class="i18n-zh">论文方向</span><span class="i18n-en">Thesis Directions</span></a>
+<a href="pages/research-positioning.html"><span class="i18n-zh">研究定位与硕博贯通</span><span class="i18n-en">Positioning &amp; M–PhD Continuity</span></a>
+<a href="pages/uu-programme-dossier.html"><span class="i18n-zh">UU 项目全览</span><span class="i18n-en">UU Programme Dossier</span></a>
+<a href="pages/phd-pathways.html"><span class="i18n-zh">博士延伸路径</span><span class="i18n-en">PhD Pathways</span></a>
+<a href="pages/study-plan.html"><span class="i18n-zh">选课与学习计划</span><span class="i18n-en">Study Plan</span></a>
+<a href="pages/literature-review.html"><span class="i18n-zh">文献综述</span><span class="i18n-en">Literature Review</span></a>
+<div class="side-title"><span class="i18n-zh">数据</span><span class="i18n-en">Data</span></div>
+<a href="registry.html" class="active"><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp; Claims</span></a>
+<a href="graph.html"><span class="i18n-zh">知识图谱</span><span class="i18n-en">Knowledge Graph</span></a>
+<a href="pages/taxonomy.html"><span class="i18n-zh">类目体系</span><span class="i18n-en">Taxonomy</span></a>
+<a href="pages/data-dictionary.html"><span class="i18n-zh">数据字典</span><span class="i18n-en">Data Dictionary</span></a>
+<a href="pages/er-model.html"><span class="i18n-zh">ER 模型</span><span class="i18n-en">ER Model</span></a>
+<a href="pages/entry-templates.html"><span class="i18n-zh">登记模板</span><span class="i18n-en">Entry Templates</span></a>
+<a href="pages/database-readme.html"><span class="i18n-zh">数据库说明</span><span class="i18n-en">Database &amp; Graph</span></a>
+<div class="side-title"><span class="i18n-zh">其他</span><span class="i18n-en">Other</span></div>
+<a href="pages/chat-archive.html"><span class="i18n-zh">对话存档</span><span class="i18n-en">Chat Archive</span></a>
+<a href="pages/chat-original.html"><span class="i18n-zh">对话原文</span><span class="i18n-en">Original Conversation</span></a>
+<a href="pages/readme.html"><span class="i18n-zh">README</span><span class="i18n-en">README</span></a>
+<a href="pages/agents.html"><span class="i18n-zh">AGENTS 工作手册</span><span class="i18n-en">AGENTS Manual</span></a>
+<a href="pages/schema-readme.html"><span class="i18n-zh">Schema 说明</span><span class="i18n-en">Schema Overview</span></a>
+</nav>
+<main class="content wide">
+<section class="hero"><h1><span class="i18n-zh">资料来源与主张库</span><span class="i18n-en">Registry &amp;amp; Claims</span></h1><p class="sub">Sources · Claims · Entities · Events · Questions</p><p class="lede"><span class="i18n-zh">数据来自 heritage.db(由 data-infrastructure/database/load.py 从登记区重建)。支持关键词搜索;点击标签切换类别。</span><span class="i18n-en">Data comes from heritage.db (rebuilt from the registry by data-infrastructure/database/load.py). Keyword search; use the tabs to switch category.</span></p></section>
+<div class="toolbar"><input id="reg-q" type="search" data-ph-zh="搜索:编号 / 标题 / 文本 / 实体名 / 类型 …" data-ph-en="Search: ID / title / text / entity / type …" placeholder="搜索 Search…"><div class="tabs" id="reg-tabs"><button data-tab="claims" class="active"><span class="i18n-zh">主张</span><span class="i18n-en">Claims</span> <span class="cnt">58</span></button><button data-tab="sources"><span class="i18n-zh">来源</span><span class="i18n-en">Sources</span> <span class="cnt">51</span></button><button data-tab="entities"><span class="i18n-zh">实体</span><span class="i18n-en">Entities</span> <span class="cnt">194</span></button><button data-tab="events"><span class="i18n-zh">事件</span><span class="i18n-en">Events</span> <span class="cnt">10</span></button><button data-tab="questions"><span class="i18n-zh">研究问题</span><span class="i18n-en">Questions</span> <span class="cnt">7</span></button></div></div>
+<div class="count" id="reg-count"></div>
+<div id="reg-out"></div>
+</main>
+</div>
+<footer class="footer"><span class="i18n-zh">数据源: 仓库 Markdown + heritage.db + graph/*.json · 由 site/build.py 生成 · 2026-12-29</span><span class="i18n-en">Data: repo Markdown + heritage.db + graph/*.json · generated by site/build.py · 2026-12-29</span></footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/data.js"></script><script src="assets/app.js"></script>
+</body>
+</html>

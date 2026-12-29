@@ -23,7 +23,7 @@ language: zh                   # ★ ISO 639-1(原文语言)
 repository: INS-000000         # 保存机构(可空)
 identifier: ""                 # 档案号/DOI/ISBN
 url: ""                        # ★
-access_status: open            # ★ open|restricted|by_request|not_digitized
+access_status: open            # ★ open|restricted|by_request|not_digitized|unknown(未打开或可访问性未核)
 access_date: 2026-12-27        # ★
 content_summary: ""            # 摘要(引用必须回原文)
 rights: ""                     # 版权与使用限制
@@ -54,7 +54,7 @@ supports:
     quote: ""                  # ★ 原文引述
     span: ""                   # 页码/URL 片段/档案号
     direction: supports        # supports|contradicts|context
-    independence: false        # 是否独立来源
+    independence: null         # 三态(v0.3):null=未评估;true=独立来源;false=与主张对象不独立(机构自述)
 contradiction_notes: ""        # 相反证据
 checked_by: ""                 # 核查人
 checked_at: 2026-12-27

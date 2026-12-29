@@ -2,6 +2,9 @@
 
 > 字段类型约定:`text`(自由文本,建议多语言时用 NAM 表)、`fuzzy_date`(见 01 §6)、`enum`(词表见文末)、`ref`(外键 → 实体 ID)、`json`(结构化子对象)、`bool`、`int`、`float`、`timestamp`。
 > 必填(NOT NULL)字段标注 ★;其余可空但登记时应尽量填写。**所有 `★` 字段缺一则记录不可入库。**
+> **版本:** v0.3(2026-12-29,`decisions.md` #17;增量变更,只增不删):§1 新增 `schema_version` 行并说明权利三枚举的默认值;§5 `independence` 改为三态、`claim`/`claim_support` 记 `schema_version`;§6 `event_type += designation`、新增 `institution_type` 词表行(含 `company`);弃用 ID 机制见 §7.7。
+> **v0.2**(2026-12-28):§1 / §6 `access_status` 增加 `unknown`(未打开、可访问性未核的检索级来源)。
+> 入库后的机器校验:`../database/validate.py`(硬门;含模式版本与弃用 ID 检查)。迁移记录亦见 `database/schema.sql` 头部与库内 `schema_meta` 表。
 
 ## §1 DB01 · Sources & Literature(来源资料表 SRC)
 
@@ -15,12 +18,12 @@
 | source_type ★ | text | | 细分:档案/论文/书籍/网页/数据库/照片… |
 | publication_date | fuzzy_date | | 出版或形成时间 |
 | historical_period | text | | 资料所涉及的历史时期(可与出版时间不同) |
-| language ★ | text | ISO 639-1 或 BCP47 | 资料语言(引用语言保留原文) |
+| language ★ | text | ISO 639-1 或 BCP47;双语来源以 `+` 连接(如 `ja+en`) | 资料语言(引用语言保留原文;引文须与来源所登记语言之一的文字一致) |
 | repository | ref INS- | | 保存机构 |
 | collection_id | ref COL- | | 所属档案系列或收藏 |
 | identifier | text | | 档案号 / DOI / ISBN |
 | url ★ | text | | 官方网址或数字对象链接 |
-| access_status ★ | enum | open / restricted / by_request / not_digitized | 开放 / 限制 / 需申请 / 未数字化(对话 [13] 4.1) |
+| access_status ★ | enum | open / restricted / by_request / not_digitized / unknown | 开放 / 限制 / 需申请 / 未数字化(对话 [13] 4.1);unknown = 未打开、可访问性未核(v0.2) |
 | access_date ★ | date | | 访问日期(M4:溯源必填) |
 | content_summary | text | | 内容摘要(注明是摘要,引用须回原文) |
 | rights | text | | 版权与使用限制 |
@@ -35,6 +38,9 @@
 | verification_status | enum | Discovered/Extracted/Verified/Partially Verified/Disputed/Unverified/Rejected | 核实状态(对话 [13] 6.1) |
 | reliability_notes | text | | 来源质量说明(类型、形成背景、具体支持什么事实——不打笼统可信度分) |
 | last_checked_at | timestamp | | 最后核查时间 |
+| schema_version | text | | 该记录提取时所用的数据字典版本(v0.3 起由加载器写入;整库版本见 `schema_meta`) |
+
+> **权利三枚举的默认值(v0.3):** `download_permitted` / `display_permitted` / `ai_training_permitted` 未登记时,加载器写入 `unknown`(= 未查明,不是「允许」也不是「禁止」);`license` 未登记时留空,由 `validate.py` 逐条报出。
 
 ## §2 DB02 · Heritage Objects & Collections(对象 OBJ / 收藏 COL)
 
@@ -176,6 +182,7 @@
 | contradiction_notes | text | | 相反证据与争议登记 |
 | checked_by / checked_at | text / timestamp | | 核查人与核查日期(对话 [13] 6.1) |
 | next_step | text | | 待解决事项/下一步 |
+| schema_version | text | | 该主张提取/核实时所用的数据字典版本(v0.3) |
 
 ### CLM_SUPPORT 证据支撑表
 
@@ -187,7 +194,7 @@
 | quote | text | | 原文引述(落到原文片段,不落到摘要,M4.16) |
 | span | text | | 定位:页码 / URL 片段 / 档案号 |
 | direction ★ | enum | supports / contradicts / context | 证据方向 |
-| independence | bool | | 是否独立来源 |
+| independence | 三态 | | v0.3:**NULL = 未评估;1 = 独立来源;0 = 与主张对象不独立**(如持有机构对自身收藏的表述、据持有机构提名形成的登记页)。不得默认填 1 |
 
 ### QST 研究问题表
 
@@ -205,14 +212,15 @@
 | 词表 | 值 |
 |---|---|
 | source_category S01–S08 | 官方机构资料 · 原始历史档案 · 学术文献 · 收藏目录 · 图像资料 · 数字资源 · 政策与规范 · 口述与实践资料 |
-| access_status | open / restricted / by_request / not_digitized |
+| access_status | open / restricted / by_request / not_digitized / unknown(v0.2) |
 | evidence_level E1–E5 | primary_evidence(E1)/ scholarly_evidence(E2)/ institutional_evidence(E3)/ secondary_reporting(E4)/ preliminary_lead(E5) |
 | verification_status | Discovered / Extracted / Verified / Partially_Verified / Disputed / Unverified / Rejected |
 | claim_type | historical_fact / scholarly_interpretation / heritage_assessment / legal_claim / normative_recommendation |
-| event_type | expedition / excavation / collection_formation / transport / accession / transfer / research / exhibition / conservation / cooperation / agreement / digitization / other |
+| event_type | expedition / excavation / collection_formation / transport / accession / transfer / research / exhibition / conservation / cooperation / agreement / digitization / designation(v0.3) / other |
 | evt_role | agent / collector / subject / place / origin / recipient / witness / institution / co_participant |
 | rel_type | member_of / located_at / part_of / same_as_authority / alias_of / related_person / supersedes |
 | name_type | preferred / original / historical / translated / alias |
+| institution_type | museum / university / archive / library / research / government / international / company(v0.3) / other |
 
 ## §7 约束与校验规则(入库前)
 
@@ -221,3 +229,5 @@
 3. 日期字段缺 `precision` 与 `expression_original` → 拒收(模糊日期不得伪装精确)。
 4. 集合级主张(scope=collection)不得同时指向单件 OBJ 作为直接支撑。
 5. 同实体重复登记须先过实体消歧(NAM 别名核对);不可判的合并交人类门(M4.12)。
+6. **机器校验(v0.2):** 入库后运行 `python ../database/validate.py`——以上 1–5 中的可机判项(必填、枚举、外键、已核实主张的证据链、登记区↔库覆盖、研究方向敏感性准入)为**硬门**,不过即非零退出、不得发布;其余为软警告,每次逐条过目。
+7. **弃用 ID(v0.3,schema-evolution):** 同一实体出现重复 ID 时,在 `database/seed.yaml` 登记一条 `alias_of` 关系(旧 ID → 规范 ID)即完成弃用——旧 ID 保持可解析、描述标注「已弃用 · 重定向」、类目转给规范 ID;弃用 ID 不得再用于事件参与、收藏归属、地点层级等位置(`validate.py` H8)。永不删除旧 ID。每次模式变更须同步三处:本文件版本、`database/schema.sql` 头部迁移记录、`database/load.py` 的 `SCHEMA_HISTORY`(`validate.py` H7 校验一致)。
